@@ -1,5 +1,7 @@
 # WGU Study Deck
 
+**Live site:** https://lubbockdesign.github.io/study/
+
 A Quizlet-style study site for the key terms of each WGU course: flashcards, learn mode, graded practice tests, a match game and a searchable term list.
 
 ## Study modes
