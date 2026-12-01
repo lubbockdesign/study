@@ -523,8 +523,7 @@
         "Product owner"
       ],
       "answer": "Project manager",
-      "explanation": "Project managers coordinate specific initiatives: they plan activities, manage timelines, and remove obstacles for the team.",
-      "answerSource": "claude"
+      "explanation": "Project managers coordinate specific initiatives: they plan activities, manage timelines, and remove obstacles for the team."
     },
     {
       "question": "A media company is launching a new mobile application and needs to ensure it meets user expectations. Which IT role is responsible for gathering feedback to improve the app?",
@@ -535,8 +534,7 @@
         "Network security specialist"
       ],
       "answer": "Quality assurance tester",
-      "explanation": "Quality assurance testers check the app against user expectations and report issues and feedback so it can be improved. (Systems analyst is the closest alternative; confirm with your course materials.)",
-      "answerSource": "claude"
+      "explanation": "Quality assurance testers check the app against user expectations and report issues and feedback so it can be improved."
     },
     {
       "question": "Which feature distinguishes a hierarchical organizational structure?",
@@ -547,8 +545,7 @@
         "Employees report to multiple project managers."
       ],
       "answer": "A clear chain of command with centralized decision-making.",
-      "explanation": "A hierarchical structure is a pyramid with clear levels of authority. Few layers describes a flat structure; multiple managers describes a matrix.",
-      "answerSource": "claude"
+      "explanation": "A hierarchical structure is a pyramid with clear levels of authority. Few layers describes a flat structure; multiple managers describes a matrix."
     },
     {
       "question": "A nonprofit organization is implementing a new system to better understand donor behavior. Which role is responsible for examining the facts gathered and providing insights to support fundraising strategies?",
@@ -559,8 +556,7 @@
         "IT specialist"
       ],
       "answer": "Data analyst",
-      "explanation": "Data analysts examine collected data and turn it into insights that support decisions.",
-      "answerSource": "claude"
+      "explanation": "Data analysts examine collected data and turn it into insights that support decisions."
     },
     {
       "question": "Which leadership role is responsible for aligning technology strategy with business goals and overseeing IT budgets?",
@@ -571,8 +567,7 @@
         "Chief Information Officer (CIO)."
       ],
       "answer": "Chief Information Officer (CIO).",
-      "explanation": "The CIO is responsible for IT strategy and its alignment with business goals. The CTO focuses on technological innovation and infrastructure.",
-      "answerSource": "claude"
+      "explanation": "The CIO is responsible for IT strategy and its alignment with business goals. The CTO focuses on technological innovation and infrastructure."
     },
     {
       "question": "A transportation company is implementing new technology to track vehicle performance in real time and improve fleet efficiency. Which role is responsible for connecting these monitoring devices with the company's existing digital infrastructure?",
@@ -583,8 +578,7 @@
         "Web developer"
       ],
       "answer": "Systems engineer",
-      "explanation": "Systems engineers design and integrate components so new devices work with existing systems.",
-      "answerSource": "claude"
+      "explanation": "Systems engineers design and integrate components so new devices work with existing systems."
     },
     {
       "question": "What does the concept of span of control describe in an organizational structure?",
@@ -595,8 +589,7 @@
         "The formal process for resolving internal communication issues"
       ],
       "answer": "The number of direct reports a manager supervises",
-      "explanation": "Span of control is the number of subordinates a manager directly oversees. The authority path from top to bottom is the chain of command.",
-      "answerSource": "claude"
+      "explanation": "Span of control is the number of subordinates a manager directly oversees. The authority path from top to bottom is the chain of command."
     },
     {
       "question": "Which operational role is matched to the responsibility described as \"Designs and maintains the organization's computer networks and ensures reliable connectivity\"?",
@@ -607,8 +600,7 @@
         "System administrator."
       ],
       "answer": "Network administrator.",
-      "explanation": "Network roles design and maintain computer networks and keep connectivity reliable.",
-      "answerSource": "claude"
+      "explanation": "Network roles design and maintain computer networks and keep connectivity reliable."
     }
   ]
 }
