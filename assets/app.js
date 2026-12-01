@@ -96,6 +96,7 @@
     learn: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>',
     test: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>',
     match: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>',
+    quiz: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>',
     list: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>',
     star: (on) => `<svg viewBox="0 0 24 24" width="20" height="20" fill="${on ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>`,
     left: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>',
@@ -105,9 +106,12 @@
     ["flashcards", "Flashcards", ICON.cards],
     ["learn", "Learn", ICON.learn],
     ["test", "Test", ICON.test],
+    ["questions", "Questions", ICON.quiz],
     ["match", "Match", ICON.match],
     ["terms", "Terms", ICON.list],
   ];
+
+  const modesFor = (c) => MODES.filter(([m]) => m !== "questions" || c.questions.length);
 
   /* ---------- data loading ---------- */
   async function loadData() {
@@ -123,6 +127,7 @@
         const c = await r.json();
         c.id = id;
         c.terms = (c.terms || []).filter((t) => t && t.term && t.definition);
+        c.questions = (c.questions || []).filter((q) => q && q.question && Array.isArray(q.choices) && q.choices.includes(q.answer));
         return c;
       } catch (e) {
         console.warn("Failed to load course", id, e);
@@ -138,7 +143,7 @@
     const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean).map(decodeURIComponent);
     window.scrollTo(0, 0);
     if (parts[0] === "course" && courses[parts[1]]) {
-      const mode = MODES.some((m) => m[0] === parts[2]) ? parts[2] : "flashcards";
+      const mode = modesFor(courses[parts[1]]).some((m) => m[0] === parts[2]) ? parts[2] : "flashcards";
       renderCourse(courses[parts[1]], mode);
     } else {
       renderHome();
@@ -156,7 +161,7 @@
         <span class="course-code">${esc(c.code || id)}</span>
         <h2>${esc(c.title || id)}</h2>
         ${c.description ? `<p class="muted small" style="margin:0">${esc(c.description)}</p>` : ""}
-        <div class="meta"><span>${c.terms.length} terms</span><span>${pct}% mastered</span>${stars ? `<span>★ ${stars}</span>` : ""}</div>
+        <div class="meta"><span>${c.terms.length} terms</span>${c.questions.length ? `<span>${c.questions.length} questions</span>` : ""}<span>${pct}% mastered</span>${stars ? `<span>★ ${stars}</span>` : ""}</div>
         <div class="bar"><span style="width:${pct}%"></span></div>
       </a>`;
     }).join("");
@@ -176,11 +181,12 @@
       <div class="course-head">
         <span class="course-code">${esc(c.code || c.id)}</span>
         <h1 style="margin-top:8px">${esc(c.title || c.id)}</h1>
-        <p class="muted" style="margin:0">${c.terms.length} terms · ${masteredPct(c)}% mastered</p>
+        <p class="muted" style="margin:0">${c.terms.length} terms${c.questions.length ? ` · ${c.questions.length} practice questions` : ""} · ${masteredPct(c)}% mastered</p>
       </div>
-      <nav class="modes">${MODES.map(([m, label, icon]) => `<a class="mode ${m === mode ? "active" : ""}" href="#/course/${encodeURIComponent(c.id)}/${m}">${icon}<span>${label}</span></a>`).join("")}</nav>
+      <nav class="modes" style="--n:${modesFor(c).length}">${modesFor(c).map(([m, label, icon]) => `<a class="mode ${m === mode ? "active" : ""}" href="#/course/${encodeURIComponent(c.id)}/${m}">${icon}<span>${label}</span></a>`).join("")}</nav>
       <section id="view"></section>`;
     const view = document.getElementById("view");
+    if (mode === "questions") return viewQuestions(c, view);
     if (!c.terms.length) { view.innerHTML = `<div class="panel empty"><p class="muted">This course has no terms yet.</p></div>`; return; }
     ({ flashcards: viewFlashcards, learn: viewLearn, test: viewTest, match: viewMatch, terms: viewTerms })[mode](c, view);
   }
@@ -450,7 +456,8 @@
   /* ---------- test ---------- */
   function viewTest(c, view) {
     const max = c.terms.length;
-    const s = { count: Math.min(20, max), types: { mc: true, tf: true, written: false }, answerWith: "term", starredOnly: false };
+    const qmax = c.questions.length;
+    const s = { count: Math.min(20, max), qcount: Math.min(10, qmax), types: { mc: true, tf: true, written: false, pq: qmax > 0 }, answerWith: "term", starredOnly: false };
 
     function setup() {
       const best = (store.best[c.id] || {}).test;
@@ -459,11 +466,13 @@
         <h2>Practice test</h2>
         <p class="muted">A graded mix of question types, like an exam. ${best != null ? `Your best: <b>${best}%</b>` : ""}</p>
         <div class="settings-grid">
-          <div><label for="qcount">Questions (max ${max})</label><input class="input" id="qcount" type="number" min="1" max="${max}" value="${s.count}" style="max-width:140px;margin-top:6px"></div>
+          <div><label for="qcount">Term questions (max ${max})</label><input class="input" id="qcount" type="number" min="1" max="${max}" value="${s.count}" style="max-width:140px;margin-top:6px"></div>
           <div><label>Question types</label><div class="toolbar" style="margin-top:6px">
             <button class="chip ${s.types.mc ? "on" : ""}" data-type="mc">Multiple choice</button>
             <button class="chip ${s.types.tf ? "on" : ""}" data-type="tf">True / False</button>
-            <button class="chip ${s.types.written ? "on" : ""}" data-type="written">Written</button></div></div>
+            <button class="chip ${s.types.written ? "on" : ""}" data-type="written">Written</button>
+            ${qmax ? `<button class="chip ${s.types.pq ? "on" : ""}" data-type="pq">Practice questions</button>` : ""}</div></div>
+          ${qmax && s.types.pq ? `<div><label for="pqcount">Practice questions to include (max ${qmax})</label><input class="input" id="pqcount" type="number" min="1" max="${qmax}" value="${s.qcount}" style="max-width:140px;margin-top:6px"></div>` : ""}
           <div><label>Answer with</label><div class="toolbar" style="margin-top:6px">
             <button class="chip ${s.answerWith === "term" ? "on" : ""}" data-aw="term">Term</button>
             <button class="chip ${s.answerWith === "definition" ? "on" : ""}" data-aw="definition">Definition</button></div>
@@ -473,7 +482,9 @@
             <button class="chip ${s.starredOnly ? "on" : ""}" data-so="1" ${starredCount ? "" : "disabled"}>★ Starred (${starredCount})</button></div></div>
         </div>
         <div class="row" style="margin-top:18px"><button class="btn btn-primary" data-start="1">Create test</button></div></div>`;
-      view.querySelector("#qcount").oninput = (e) => { s.count = Math.max(1, Math.min(max, +e.target.value || 1)); };
+      view.querySelector("#qcount").oninput = (e) => { s.count = Math.max(s.types.pq ? 0 : 1, Math.min(max, +e.target.value || 0)); };
+      const pqi = view.querySelector("#pqcount");
+      if (pqi) pqi.oninput = (e) => { s.qcount = Math.max(1, Math.min(qmax, +e.target.value || 1)); };
       view.onclick = (e) => {
         const b = e.target.closest("button"); if (!b) return;
         if (b.dataset.type) { const k = b.dataset.type; s.types[k] = !s.types[k]; if (!Object.values(s.types).some(Boolean)) s.types[k] = true; setup(); }
@@ -485,10 +496,11 @@
 
     function build() {
       const terms = sample(pool(c, s.starredOnly), s.count);
-      const kinds = Object.keys(s.types).filter((k) => s.types[k]);
+      const kinds = ["mc", "tf", "written"].filter((k) => s.types[k]);
+      const termQs = kinds.length ? terms : [];
       const qField = s.answerWith === "term" ? "definition" : "term";
       const aField = s.answerWith;
-      const qs = terms.map((t, i) => {
+      const qs = termQs.map((t, i) => {
         const kind = kinds[i % kinds.length];
         if (kind === "mc" && c.terms.length < 2) return { kind: "written", t };
         if (kind === "mc") return { kind, t, opts: mcOptions(c, t, aField), qField, aField };
@@ -500,12 +512,17 @@
         }
         return { kind: "written", t };
       });
-      const order = shuffle(qs.map((_, i) => i)).sort((a, b) => ["tf", "mc", "written"].indexOf(qs[a].kind) - ["tf", "mc", "written"].indexOf(qs[b].kind));
+      if (s.types.pq) sample(c.questions, s.qcount).forEach((pq) => qs.push({ kind: "pq", pq, opts: shuffle(pq.choices) }));
+      if (!qs.length) return;
+      const KORDER = ["tf", "mc", "pq", "written"];
+      const order = shuffle(qs.map((_, i) => i)).sort((a, b) => KORDER.indexOf(qs[a].kind) - KORDER.indexOf(qs[b].kind));
       const ordered = order.map((i) => qs[i]);
       const answers = new Array(ordered.length).fill(null);
 
       view.innerHTML = `<form id="testform" autocomplete="off">${ordered.map((q, i) => {
-        const head = `<div class="q-label">${i + 1} of ${ordered.length} · ${q.kind === "mc" ? "Multiple choice" : q.kind === "tf" ? "True or false" : "Written"}</div>`;
+        const head = `<div class="q-label">${i + 1} of ${ordered.length} · ${q.kind === "mc" ? "Multiple choice" : q.kind === "tf" ? "True or false" : q.kind === "pq" ? "Practice question" : "Written"}</div>`;
+        if (q.kind === "pq") return `<div class="panel test-q" data-q="${i}">${head}<div class="question">${esc(q.pq.question)}</div>
+          <div class="options">${q.opts.map((o, j) => `<button type="button" class="option" data-q="${i}" data-o="${j}"><span class="num">${String.fromCharCode(65 + j)}</span><span>${esc(o)}</span></button>`).join("")}</div><div class="fb"></div></div>`;
         if (q.kind === "mc") return `<div class="panel test-q" data-q="${i}">${head}<div class="question">${esc(q.t[q.qField])}</div>
           <div class="options">${q.opts.map((o, j) => `<button type="button" class="option" data-q="${i}" data-o="${j}"><span class="num">${String.fromCharCode(65 + j)}</span><span>${esc(o[q.aField])}</span></button>`).join("")}</div><div class="fb"></div></div>`;
         if (q.kind === "tf") return `<div class="panel test-q" data-q="${i}">${head}
@@ -538,7 +555,10 @@
       qs.forEach((q, i) => {
         const card = view.querySelector(`.test-q[data-q="${i}"]`);
         let ok;
-        if (q.kind === "mc") {
+        if (q.kind === "pq") {
+          ok = answers[i] != null && q.opts[answers[i]] === q.pq.answer;
+          card.querySelectorAll("button.option").forEach((b, j) => { if (q.opts[j] === q.pq.answer) b.classList.add("correct"); else if (j === answers[i]) b.classList.add("wrong"); });
+        } else if (q.kind === "mc") {
           ok = answers[i] != null && q.opts[answers[i]] === q.t;
           card.querySelectorAll("button.option").forEach((b, j) => { if (q.opts[j] === q.t) b.classList.add("correct"); else if (j === answers[i]) b.classList.add("wrong"); });
         } else if (q.kind === "tf") {
@@ -550,7 +570,9 @@
         card.querySelectorAll("button, input").forEach((el) => (el.disabled = true));
         card.classList.add(ok ? "graded-good" : "graded-bad");
         if (ok) right++;
-        if (!ok) {
+        if (q.kind === "pq") {
+          card.querySelector(".fb").innerHTML = pqFeedback(q.pq, ok, answers[i] == null);
+        } else if (!ok) {
           setLevel(c.id, q.t, 0);
           const correct = q.kind === "tf" ? `${q.t.term} — ${q.t.definition}` : q.kind === "mc" ? q.t[q.aField] : q.t.term;
           card.querySelector(".fb").innerHTML = `<div class="feedback bad"><b>${answers[i] == null || answers[i] === "" ? "Skipped" : "Incorrect"}</b><div class="answer">${esc(correct)}</div></div>`;
@@ -572,6 +594,63 @@
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
     setup();
+  }
+
+  /* ---------- practice questions ---------- */
+  function pqFeedback(q, ok, skipped) {
+    const note = q.answerSource === "claude" ? `<div class="small" style="margin-top:6px;color:var(--muted)">Answer not confirmed by WGU: the original question was unanswered, so this is a best answer.</div>` : "";
+    return `<div class="feedback ${ok ? "good" : "bad"}"><b>${ok ? "Correct" : skipped ? "Skipped" : "Incorrect"}</b>
+      ${ok ? "" : `<div class="answer">${esc(q.answer)}</div>`}
+      ${q.explanation ? `<div style="color:var(--text);margin-top:6px">${esc(q.explanation)}</div>` : ""}${note}</div>`;
+  }
+
+  function viewQuestions(c, view) {
+    const s = { list: [], i: 0, right: 0, missed: [], answered: false, opts: [] };
+    function start(list) {
+      s.list = shuffle(list); s.i = 0; s.right = 0; s.missed = []; draw();
+    }
+    function draw() {
+      if (s.i >= s.list.length) return finish();
+      const q = s.list[s.i];
+      s.opts = shuffle(q.choices); s.answered = false;
+      const pct = Math.round((s.i / s.list.length) * 100);
+      view.innerHTML = `<div class="progress-row"><span class="small muted">${s.i + 1} / ${s.list.length} · ${s.right} correct</span><div class="bar"><span style="width:${pct}%"></span></div></div>
+        <div class="panel"><div class="q-label">Practice question</div><div class="question">${esc(q.question)}</div>
+        <div class="options">${s.opts.map((o, j) => `<button class="option" data-o="${j}"><span class="num">${j + 1}</span><span>${esc(o)}</span></button>`).join("")}</div>
+        <div id="fb"></div></div>`;
+    }
+    function pick(j) {
+      if (s.answered) return;
+      s.answered = true;
+      const q = s.list[s.i];
+      const ok = s.opts[j] === q.answer;
+      if (ok) s.right++; else s.missed.push(q);
+      view.querySelectorAll(".option").forEach((el, k) => {
+        el.disabled = true;
+        if (s.opts[k] === q.answer) el.classList.add("correct"); else if (k === j) el.classList.add("wrong");
+      });
+      view.querySelector("#fb").innerHTML = pqFeedback(q, ok, false) +
+        `<div class="row" style="margin-top:12px"><button class="btn btn-primary" data-next="1">${s.i + 1 < s.list.length ? "Next question" : "See results"}</button><span class="muted small">or press Enter</span></div>`;
+    }
+    function finish() {
+      const pct = Math.round((s.right / s.list.length) * 100);
+      setBest(c.id, "questions", pct, (a, b) => a > b);
+      view.innerHTML = `<div class="panel done-card"><div class="score-big">${pct}%</div><p class="muted">${s.right} of ${s.list.length} correct</p>
+        <div class="row">${s.missed.length ? `<button class="btn btn-primary" data-retry="1">Retry ${s.missed.length} missed</button>` : ""}<button class="btn" data-all="1">Start over</button></div></div>`;
+    }
+    view.onclick = (e) => {
+      const b = e.target.closest("button"); if (!b) return;
+      if (b.dataset.o != null) pick(+b.dataset.o);
+      else if (b.dataset.next) { s.i++; draw(); }
+      else if (b.dataset.retry) start(s.missed);
+      else if (b.dataset.all) start(c.questions);
+    };
+    cleanup = onKeys((e) => {
+      if (s.i >= s.list.length) return;
+      if (e.key === "Enter" && s.answered) { e.preventDefault(); s.i++; draw(); }
+      else if (!s.answered && /^[1-9]$/.test(e.key) && +e.key <= s.opts.length) pick(+e.key - 1);
+    });
+    start(c.questions);
   }
 
   /* ---------- match ---------- */

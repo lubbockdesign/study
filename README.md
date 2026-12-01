@@ -9,6 +9,7 @@ A Quizlet-style study site for the key terms of each WGU course: flashcards, lea
 - **Flashcards**: flip cards, shuffle, show the definition first, star hard terms, and sort cards into "Know it" or "Still learning". Keys: `Space` flips, `←`/`→` move, `1`/`2` grade, `S` stars.
 - **Learn**: multiple choice first, then typed answers. Terms you miss come back until you've mastered them.
 - **Test**: an exam-style mix of multiple choice, true/false and written questions, graded at the end with a review of every miss.
+- **Questions**: practice exam-style questions for courses that have them, with explanations after each answer and a retry of the ones you missed. They can also be mixed into Test.
 - **Match**: pair 6 terms with their definitions against the clock.
 - **Terms**: search every term and see how well you know each one.
 
@@ -25,9 +26,19 @@ Stars, mastery and best scores are saved in your browser (localStorage), so they
      "description": "Optional one-line description",
      "terms": [
        { "term": "Term", "definition": "Definition", "unit": "Optional section name" }
+     ],
+     "questions": [
+       {
+         "question": "Optional practice question?",
+         "choices": ["A", "B", "C", "D"],
+         "answer": "B",
+         "explanation": "Optional explanation shown after answering"
+       }
      ]
    }
    ```
+
+   `answer` must exactly match one of the `choices`. Add `"answerSource": "claude"` when the answer wasn't confirmed by the course, and the site will flag it.
 
 2. Add the id to the list in `data/courses.json`.
 

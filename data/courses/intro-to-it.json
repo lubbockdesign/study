@@ -259,5 +259,356 @@
       "term": "transportation management software",
       "definition": "a system for planning and executing the physical movement of goods"
     }
+  ],
+  "questions": [
+    {
+      "question": "Which area of IT uses virtualized resources to provide scalable, flexible services, such as servers, storage, databases, and networking?",
+      "choices": [
+        "Cloud computing",
+        "Hardware engineering",
+        "Asset management",
+        "Technical support"
+      ],
+      "answer": "Cloud computing",
+      "explanation": "Cloud computing uses virtualized resources to provide scalable and flexible services."
+    },
+    {
+      "question": "Which area of IT protects an organization's data from unauthorized access and ensures data integrity?",
+      "choices": [
+        "IT support and help desk",
+        "Artificial intelligence and data analytics",
+        "Database management",
+        "Cybersecurity and information assurance"
+      ],
+      "answer": "Cybersecurity and information assurance",
+      "explanation": "These areas focus on protecting data from unauthorized access and ensuring data integrity."
+    },
+    {
+      "question": "A company wants to study customer purchase patterns to improve marketing strategies. Which area of IT should the company use?",
+      "choices": [
+        "Cybersecurity and information assurance",
+        "Networking and communication",
+        "IT support and help desk",
+        "Artificial intelligence and data analytics"
+      ],
+      "answer": "Artificial intelligence and data analytics",
+      "explanation": "This area uses algorithms and statistical methods to analyze data and derive insights, such as customer purchase patterns."
+    },
+    {
+      "question": "A multinational corporation is downsizing and needs to strategically optimize its IT operations to reduce costs and improve efficiency. Which area should it prioritize to ensure effective management and alignment of IT resources with business goals?",
+      "choices": [
+        "Artificial intelligence and data analytics",
+        "IT governance and management",
+        "Database management",
+        "IT support and help desk"
+      ],
+      "answer": "IT governance and management",
+      "explanation": "This area ensures the alignment of IT resources with business goals, which is key for strategic optimization."
+    },
+    {
+      "question": "Which area of IT involves the development and maintenance of applications and programs?",
+      "choices": [
+        "IT governance and management",
+        "Networking and communication",
+        "Hardware",
+        "Software"
+      ],
+      "answer": "Software",
+      "explanation": "Software development involves creating and maintaining applications and programs."
+    },
+    {
+      "question": "Which task in an organization's IT infrastructure is commonly completed with AI?",
+      "choices": [
+        "Monitoring and predicting system performance issues",
+        "Installing physical hardware and workstations",
+        "Backing up files and systems on a schedule",
+        "Managing user accounts and permissions"
+      ],
+      "answer": "Monitoring and predicting system performance issues",
+      "explanation": "AI is well-suited for analyzing system data to predict and identify potential performance issues."
+    },
+    {
+      "question": "Which software is commonly used to enhance analyses in strategic decision-making processes?",
+      "choices": [
+        "Financial management systems",
+        "Supply chain management tools",
+        "Business intelligence tools",
+        "Human resources information systems"
+      ],
+      "answer": "Business intelligence tools",
+      "explanation": "Business intelligence (BI) tools are specifically designed to analyze data and enhance strategic decision-making processes."
+    },
+    {
+      "question": "Which statement explains the difference between data and information in an IT context?",
+      "choices": [
+        "Data and information are interchangeable terms in IT.",
+        "Data is stored in databases, while information cannot be stored.",
+        "Data is raw input, while information is the organized output used for decision-making.",
+        "Data is processed insight, while information is raw, unorganized facts."
+      ],
+      "answer": "Data is raw input, while information is the organized output used for decision-making.",
+      "explanation": "Data consists of unprocessed facts; information is processed, contextualized, and supports decisions."
+    },
+    {
+      "question": "Which type of business intelligence tools are used for exploring upcoming trends?",
+      "choices": [
+        "Diagnostic analytic tools",
+        "Social media monitoring tools",
+        "Predictive analytic tools",
+        "Descriptive analytic tools"
+      ],
+      "answer": "Predictive analytic tools",
+      "explanation": "Predictive analytics is used to make predictions about future trends based on historical data."
+    },
+    {
+      "question": "A company needs to ensure its financial records are secure, accessible, and integrated with payroll and tax reporting systems. Which type of software meets this need?",
+      "choices": [
+        "Accounting software",
+        "Enterprise resource planning systems",
+        "Spreadsheet software",
+        "Database management systems"
+      ],
+      "answer": "Accounting software",
+      "explanation": "Accounting software is designed to manage financial records and can often integrate with payroll and tax reporting systems."
+    },
+    {
+      "question": "Which combination lists components commonly integrated to form an IT system in an organization?",
+      "choices": [
+        "Policies, ethics, and public relations.",
+        "Strategy, branding, and customer personas.",
+        "Buildings, vehicles, and office furniture.",
+        "Hardware, software, and networks."
+      ],
+      "answer": "Hardware, software, and networks.",
+      "explanation": "These core components work together to store, process, and transmit data."
+    },
+    {
+      "question": "What is the function of enterprise resource planning (ERP) systems in financial processes?",
+      "choices": [
+        "To manage employee recruitment and training",
+        "To automate complex logistics operations",
+        "To facilitate accurate budgeting and forecasting",
+        "To store customer feedback for marketing purposes"
+      ],
+      "answer": "To facilitate accurate budgeting and forecasting",
+      "explanation": "ERP systems help in financial processes by providing tools for budgeting and forecasting."
+    },
+    {
+      "question": "Which improvement in healthcare is the result of information technology?",
+      "choices": [
+        "Vaccines can be developed more quickly with the development of mRNA vaccines.",
+        "Health data can be securely shared with specialists for faster treatment coordination.",
+        "Robotic systems shorten recovery times by allowing surgery through smaller incisions.",
+        "The use of advanced imaging technologies leads to enhanced diagnostic accuracy."
+      ],
+      "answer": "Health data can be securely shared with specialists for faster treatment coordination.",
+      "explanation": "IT enables secure sharing of health data, which improves treatment coordination."
+    },
+    {
+      "question": "Which IT application is used to support finance and accounting?",
+      "choices": [
+        "Point-of-sale",
+        "Customer relations management",
+        "Enterprise resource planning",
+        "Learning management system"
+      ],
+      "answer": "Enterprise resource planning",
+      "explanation": "ERP systems often include finance and accounting modules to support these business functions."
+    },
+    {
+      "question": "Which area of IT is focused on protecting digital assets from unauthorized access and attacks?",
+      "choices": [
+        "Networking and communication.",
+        "Cybersecurity and information assurance.",
+        "IT support and help desk.",
+        "Database management."
+      ],
+      "answer": "Cybersecurity and information assurance.",
+      "explanation": "This area implements controls such as encryption and firewalls to safeguard systems and data."
+    },
+    {
+      "question": "Which technology supports customer relationship management (CRM) to personalize interactions?",
+      "choices": [
+        "Backup power supplies that prevent outages.",
+        "Network routers that segment traffic.",
+        "Operating systems that schedule CPU tasks.",
+        "CRM platforms that track customer history and preferences."
+      ],
+      "answer": "CRM platforms that track customer history and preferences.",
+      "explanation": "These systems centralize interactions and enable tailored communication."
+    },
+    {
+      "question": "How does the role of a CTO in a start-up with a flat structure differ from a CTO in a hierarchical organization?",
+      "choices": [
+        "CTOs in flat structures focus primarily on technical execution rather than strategic oversight.",
+        "CTOs in flat structures have a limited influence on company culture.",
+        "CTOs in flat structures delegate most technical decisions to team leads.",
+        "CTOs in flat structures often have broader responsibilities and direct involvement in daily operations."
+      ],
+      "answer": "CTOs in flat structures often have broader responsibilities and direct involvement in daily operations.",
+      "explanation": "In a flat structure, leaders like CTOs typically wear multiple hats and are more hands-on."
+    },
+    {
+      "question": "How are IT roles structured within a matrix organization?",
+      "choices": [
+        "IT roles operate autonomously and select tasks without managerial guidance.",
+        "IT roles collaborate across departments and report to both functional and project managers.",
+        "IT roles are assigned exclusively to projects and report only to project managers.",
+        "IT roles are isolated within the IT department with no cross-functional reporting."
+      ],
+      "answer": "IT roles collaborate across departments and report to both functional and project managers.",
+      "explanation": "This is the defining feature of a matrix organization."
+    },
+    {
+      "question": "Which IT capability enhances supply chain management (SCM) by reducing stockouts and excess inventory?",
+      "choices": [
+        "Local-only file storage on employee laptops.",
+        "Word processing templates for supplier letters.",
+        "Desktop wallpaper rotation for warehouse terminals.",
+        "Real-time inventory tracking and logistics optimization tools."
+      ],
+      "answer": "Real-time inventory tracking and logistics optimization tools.",
+      "explanation": "These tools improve visibility and decision-making across the supply chain."
+    },
+    {
+      "question": "A telecommunications company is restructuring its IT department to support customer service operations better. The company wants to ensure customer information is managed efficiently and securely. Which IT role is primarily responsible for providing the support for the telecommunications company?",
+      "choices": [
+        "Mobile app developer",
+        "Network engineer",
+        "Information security analyst",
+        "IT support technician"
+      ],
+      "answer": "Information security analyst",
+      "explanation": "Information security analysts ensure that customer information is managed securely, which is key for customer service operations."
+    },
+    {
+      "question": "A media company is developing a new digital content platform and needs to ensure seamless customer interactions with the platform. Which IT role is primarily responsible for achieving this goal?",
+      "choices": [
+        "IT auditor",
+        "Systems engineer",
+        "Database administrator",
+        "UX designer"
+      ],
+      "answer": "UX designer",
+      "explanation": "UX designers are responsible for ensuring that digital platforms are user-friendly and provide seamless customer interactions."
+    },
+    {
+      "question": "Which benefit describes how enterprise resource planning (ERP) systems support core operations?",
+      "choices": [
+        "They eliminate the need for separate accounting processes.",
+        "They centralize data and streamline workflows across departments.",
+        "They replace the need for human resource compliance audits.",
+        "They encrypt all internet traffic leaving the organization."
+      ],
+      "answer": "They centralize data and streamline workflows across departments.",
+      "explanation": "ERP integrates functions to improve reporting and coordination."
+    },
+    {
+      "question": "A multinational corporation is implementing a centralized technology assistance center to improve support efficiency across its global offices. Which role is primarily responsible for coordinating the new center?",
+      "choices": [
+        "Software engineer",
+        "Data scientist",
+        "IT service manager",
+        "Content strategist"
+      ],
+      "answer": "IT service manager",
+      "explanation": "IT service managers are responsible for overseeing and coordinating technology assistance centers."
+    },
+    {
+      "question": "A start-up is improving its software development through structured project management. Which role is responsible for coordinating project activities, managing timelines, and addressing obstacles faced by the development team?",
+      "choices": [
+        "Project manager",
+        "Business analyst",
+        "IT Manager",
+        "Product owner"
+      ],
+      "answer": "Project manager",
+      "explanation": "Project managers coordinate specific initiatives: they plan activities, manage timelines, and remove obstacles for the team.",
+      "answerSource": "claude"
+    },
+    {
+      "question": "A media company is launching a new mobile application and needs to ensure it meets user expectations. Which IT role is responsible for gathering feedback to improve the app?",
+      "choices": [
+        "Systems analyst",
+        "Quality assurance tester",
+        "Database developer",
+        "Network security specialist"
+      ],
+      "answer": "Quality assurance tester",
+      "explanation": "Quality assurance testers check the app against user expectations and report issues and feedback so it can be improved. (Systems analyst is the closest alternative; confirm with your course materials.)",
+      "answerSource": "claude"
+    },
+    {
+      "question": "Which feature distinguishes a hierarchical organizational structure?",
+      "choices": [
+        "No formal reporting relationships between teams.",
+        "A clear chain of command with centralized decision-making.",
+        "Few management layers with broad spans of control.",
+        "Employees report to multiple project managers."
+      ],
+      "answer": "A clear chain of command with centralized decision-making.",
+      "explanation": "A hierarchical structure is a pyramid with clear levels of authority. Few layers describes a flat structure; multiple managers describes a matrix.",
+      "answerSource": "claude"
+    },
+    {
+      "question": "A nonprofit organization is implementing a new system to better understand donor behavior. Which role is responsible for examining the facts gathered and providing insights to support fundraising strategies?",
+      "choices": [
+        "Operations manager",
+        "Event coordinator",
+        "Data analyst",
+        "IT specialist"
+      ],
+      "answer": "Data analyst",
+      "explanation": "Data analysts examine collected data and turn it into insights that support decisions.",
+      "answerSource": "claude"
+    },
+    {
+      "question": "Which leadership role is responsible for aligning technology strategy with business goals and overseeing IT budgets?",
+      "choices": [
+        "Chief Data Officer (CDO).",
+        "Chief Technology Officer (CTO).",
+        "Chief Security Officer (CSO).",
+        "Chief Information Officer (CIO)."
+      ],
+      "answer": "Chief Information Officer (CIO).",
+      "explanation": "The CIO is responsible for IT strategy and its alignment with business goals. The CTO focuses on technological innovation and infrastructure.",
+      "answerSource": "claude"
+    },
+    {
+      "question": "A transportation company is implementing new technology to track vehicle performance in real time and improve fleet efficiency. Which role is responsible for connecting these monitoring devices with the company's existing digital infrastructure?",
+      "choices": [
+        "Data analyst",
+        "Systems engineer",
+        "IT support specialist",
+        "Web developer"
+      ],
+      "answer": "Systems engineer",
+      "explanation": "Systems engineers design and integrate components so new devices work with existing systems.",
+      "answerSource": "claude"
+    },
+    {
+      "question": "What does the concept of span of control describe in an organizational structure?",
+      "choices": [
+        "The authority path from executive leaders to entry-level employees",
+        "The reporting relationship between employees and the CEO",
+        "The number of direct reports a manager supervises",
+        "The formal process for resolving internal communication issues"
+      ],
+      "answer": "The number of direct reports a manager supervises",
+      "explanation": "Span of control is the number of subordinates a manager directly oversees. The authority path from top to bottom is the chain of command.",
+      "answerSource": "claude"
+    },
+    {
+      "question": "Which operational role is matched to the responsibility described as \"Designs and maintains the organization's computer networks and ensures reliable connectivity\"?",
+      "choices": [
+        "User experience (UX) engineer.",
+        "Network administrator.",
+        "Quality assurance (QA) engineer.",
+        "System administrator."
+      ],
+      "answer": "Network administrator.",
+      "explanation": "Network roles design and maintain computer networks and keep connectivity reliable.",
+      "answerSource": "claude"
+    }
   ]
 }
