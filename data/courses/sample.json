@@ -1,0 +1,15 @@
+{
+  "code": "SAMPLE",
+  "title": "Sample Deck (delete me)",
+  "description": "A demo course so you can try every study mode. Replace it with your real WGU courses.",
+  "terms": [
+    { "term": "Confidentiality", "definition": "Protecting information from being accessed or disclosed to unauthorized people.", "unit": "CIA Triad" },
+    { "term": "Integrity", "definition": "Ensuring information is accurate and has not been altered without authorization.", "unit": "CIA Triad" },
+    { "term": "Availability", "definition": "Ensuring systems and data are accessible to authorized users when needed.", "unit": "CIA Triad" },
+    { "term": "Infrastructure as a Service (IaaS)", "definition": "A cloud model where the provider supplies virtualized computing resources such as servers, storage and networking.", "unit": "Cloud" },
+    { "term": "Software as a Service (SaaS)", "definition": "A cloud model where complete applications are delivered over the internet and managed by the provider.", "unit": "Cloud" },
+    { "term": "Platform as a Service (PaaS)", "definition": "A cloud model that provides a platform for developing, running and managing applications without managing the underlying infrastructure.", "unit": "Cloud" },
+    { "term": "Primary key", "definition": "A column, or set of columns, that uniquely identifies each row in a database table.", "unit": "Databases" },
+    { "term": "Foreign key", "definition": "A column in one table that refers to the primary key of another table, creating a relationship between them.", "unit": "Databases" }
+  ]
+}
