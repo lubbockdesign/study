@@ -1,0 +1,263 @@
+{
+  "code": "D322",
+  "title": "Introduction to IT",
+  "description": "IT roles, organizational structures, and core IT concepts.",
+  "terms": [
+    {
+      "term": "agile model",
+      "definition": "organizational approach emphasizing flexibility, iteration, and rapid response to change"
+    },
+    {
+      "term": "analyst",
+      "definition": "a professional who evaluates business needs and recommends technology solutions"
+    },
+    {
+      "term": "application",
+      "definition": "software program designed to perform specific tasks such as word processing, data analysis, or communication"
+    },
+    {
+      "term": "artificial intelligence (AI)",
+      "definition": "technology that enables computers to simulate human intelligence and learning"
+    },
+    {
+      "term": "business analyst",
+      "definition": "a specialist who bridges the gap between business needs and IT capabilities"
+    },
+    {
+      "term": "business process",
+      "definition": "a sequence of activities that achieve a specific organizational goal"
+    },
+    {
+      "term": "chain of command",
+      "definition": "the line of authority extending from top to bottom of an organization"
+    },
+    {
+      "term": "chief artificial intelligence officer (CAIO)",
+      "definition": "the executive leading AI strategy and implementation"
+    },
+    {
+      "term": "chief data officer (CDO)",
+      "definition": "the executive overseeing data strategy, governance, and analytics"
+    },
+    {
+      "term": "chief information officer (CIO)",
+      "definition": "the executive responsible for IT strategy and alignment with business goals"
+    },
+    {
+      "term": "chief security officer (CSO)",
+      "definition": "the executive responsible for the organization's security strategy and implementation"
+    },
+    {
+      "term": "chief technology officer (CTO)",
+      "definition": "the executive focused on technological innovation and infrastructure"
+    },
+    {
+      "term": "cloud computing",
+      "definition": "delivery of computing services over the internet, including storage, processing, and applications"
+    },
+    {
+      "term": "customer relationship management (CRM)",
+      "definition": "systems for managing all company interactions with current and potential customers"
+    },
+    {
+      "term": "cybersecurity",
+      "definition": "the practice of protecting IT systems, networks, and data from unauthorized access, cyber threats, and attacks"
+    },
+    {
+      "term": "data",
+      "definition": "raw facts, figures, or symbols without context, serving as an input for IT systems"
+    },
+    {
+      "term": "database",
+      "definition": "an organized collection of structured data that allows for efficient storage, retrieval, and management of information"
+    },
+    {
+      "term": "database analyst",
+      "definition": "a professional who manages and optimizes database systems"
+    },
+    {
+      "term": "database management",
+      "definition": "the practice of organizing, storing, and retrieving data efficiently and securely"
+    },
+    {
+      "term": "decentralized structure",
+      "definition": "an organization where decision-making authority is distributed across various levels"
+    },
+    {
+      "term": "electronic health record (EHR)",
+      "definition": "a digital version of a patient's medical history, maintained over time"
+    },
+    {
+      "term": "engineer",
+      "definition": "a professional who designs and builds technology solutions"
+    },
+    {
+      "term": "enterprise resource planning (ERP)",
+      "definition": "the integrated management of main business processes, often in real time"
+    },
+    {
+      "term": "flat structure",
+      "definition": "an organization with few or no levels of middle management between staff and executives"
+    },
+    {
+      "term": "first-line manager",
+      "definition": "the supervisor directly overseeing day-to-day operations and staff"
+    },
+    {
+      "term": "functional structure",
+      "definition": "organization divided into departments based on specialized functions"
+    },
+    {
+      "term": "hardware",
+      "definition": "physical components of a computer system, such as processors, memory, storage devices, and networking equipment"
+    },
+    {
+      "term": "IT support",
+      "definition": "a specialist who provides first-line technical support to users"
+    },
+    {
+      "term": "hierarchical structure",
+      "definition": "a traditional pyramid-shaped organization with clear levels of authority"
+    },
+    {
+      "term": "human resource management (HRM)",
+      "definition": "the process of managing a company's workforce, including recruiting, hiring, training, and supporting employees"
+    },
+    {
+      "term": "information",
+      "definition": "processed and organized data that provides meaningful insights for decision-making"
+    },
+    {
+      "term": "information assurance",
+      "definition": "measures to protect and defend information systems by ensuring availability, integrity, and confidentiality"
+    },
+    {
+      "term": "information technology (IT)",
+      "definition": "a broad field encompassing hardware, software, networks, and systems that manage and process data to support business operations"
+    },
+    {
+      "term": "insourcing",
+      "definition": "the practice of using internal staff for IT functions"
+    },
+    {
+      "term": "IT director",
+      "definition": "a senior manager overseeing specific IT functions or departments"
+    },
+    {
+      "term": "IT governance",
+      "definition": "a framework for managing IT operations and investments to support organizational goals"
+    },
+    {
+      "term": "IT manager",
+      "definition": "a middle manager who oversees specific IT teams or projects, ensuring that strategies are turned into practical tasks and operations"
+    },
+    {
+      "term": "IT systems",
+      "definition": "integrated sets of hardware, software, and networks that facilitate business processes, communication, and data management"
+    },
+    {
+      "term": "learning management system (LMS)",
+      "definition": "software for administering, documenting, and delivering educational courses"
+    },
+    {
+      "term": "line manager",
+      "definition": "the supervisor directly overseeing day-to-day operations and staff"
+    },
+    {
+      "term": "matrix structure",
+      "definition": "an organization where employees report to multiple managers (e.g., functional and project)"
+    },
+    {
+      "term": "middle manager",
+      "definition": "the leader who implements strategies and manages operational teams"
+    },
+    {
+      "term": "network",
+      "definition": "a system of interconnected computers and devices that enable communication and data sharing"
+    },
+    {
+      "term": "network engineer",
+      "definition": "an expert who designs and maintains computer networks"
+    },
+    {
+      "term": "networking",
+      "definition": "the practice of connecting computers and devices to share resources and communicate"
+    },
+    {
+      "term": "operating system (OS)",
+      "definition": "core software that manages a computer's hardware and provides an interface for users and applications"
+    },
+    {
+      "term": "organizational chart",
+      "definition": "a visual representation of how an organization is structured and how roles relate to each other"
+    },
+    {
+      "term": "organizational structure",
+      "definition": "a framework that determines how work activities and reporting relationships are coordinated"
+    },
+    {
+      "term": "outsourcing",
+      "definition": "the practice of contracting external providers for IT services"
+    },
+    {
+      "term": "point of sale (POS)",
+      "definition": "where a retail transaction is completed"
+    },
+    {
+      "term": "product manager",
+      "definition": "a leader responsible for specific technology product development"
+    },
+    {
+      "term": "project manager",
+      "definition": "a professional coordinating specific IT initiatives and deliverables"
+    },
+    {
+      "term": "project-based structure",
+      "definition": "an organization where teams are formed around specific projects or initiatives"
+    },
+    {
+      "term": "reporting relationship",
+      "definition": "the formal line of accountability between supervisor and subordinate"
+    },
+    {
+      "term": "security analyst",
+      "definition": "a specialist who protects systems and data from cyber threats"
+    },
+    {
+      "term": "security engineer",
+      "definition": "a specialist who implements cybersecurity measures"
+    },
+    {
+      "term": "software",
+      "definition": "programs and applications that instruct hardware on how to perform specific tasks"
+    },
+    {
+      "term": "span of control",
+      "definition": "the number of subordinates a manager directly oversees"
+    },
+    {
+      "term": "supply chain management (SCM)",
+      "definition": "the process of managing the flow of goods and services, from raw materials to the final product delivered to the customer"
+    },
+    {
+      "term": "systems analyst",
+      "definition": "an expert who designs and implements information systems solutions"
+    },
+    {
+      "term": "team lead",
+      "definition": "a technical supervisor guiding specific development or support teams"
+    },
+    {
+      "term": "technician",
+      "definition": "a professional who provides hands-on technical support and maintenance"
+    },
+    {
+      "term": "top-level manager",
+      "definition": "the executive responsible for organization-wide strategy and decision-making"
+    },
+    {
+      "term": "transportation management software",
+      "definition": "a system for planning and executing the physical movement of goods"
+    }
+  ]
+}

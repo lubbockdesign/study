@@ -290,8 +290,14 @@
   }
 
   /* ---------- question helpers ---------- */
+  /** Terms that share a term or definition with t would make a distractor (or a "false" pairing) actually correct. */
+  const same = (a, b) => normalize(a) === normalize(b);
+  const clashes = (x, t) => x === t || same(x.term, t.term) || same(x.definition, t.definition);
+  /** Every term whose definition is identical to t's is an acceptable typed answer. */
+  const typedOk = (c, t, given) => c.terms.some((x) => same(x.definition, t.definition) && answerMatches(given, x.term));
+
   function mcOptions(c, t, answerField) {
-    const others = c.terms.filter((x) => x !== t && x[answerField].trim().toLowerCase() !== t[answerField].trim().toLowerCase());
+    const others = c.terms.filter((x) => !clashes(x, t));
     return shuffle([t, ...sample(others, Math.min(3, others.length))]);
   }
 
@@ -370,7 +376,7 @@
         ${body}<div id="fb"></div></div>`;
       if (written) {
         const inp = view.querySelector("#wans"); inp.focus();
-        view.querySelector("#wform").onsubmit = (e) => { e.preventDefault(); if (!s.answered) result(answerMatches(inp.value, t.term), inp.value); };
+        view.querySelector("#wform").onsubmit = (e) => { e.preventDefault(); if (!s.answered) result(typedOk(c, t, inp.value), inp.value); };
       }
       view.onclick = (e) => {
         const b = e.target.closest("button"); if (!b) return;
@@ -487,7 +493,7 @@
         if (kind === "mc" && c.terms.length < 2) return { kind: "written", t };
         if (kind === "mc") return { kind, t, opts: mcOptions(c, t, aField), qField, aField };
         if (kind === "tf") {
-          const others = c.terms.filter((x) => x !== t);
+          const others = c.terms.filter((x) => !clashes(x, t));
           const truth = !others.length || Math.random() < 0.5;
           const shown = truth ? t : others[Math.floor(Math.random() * others.length)];
           return { kind, t, shown, truth, qField, aField };
@@ -539,7 +545,7 @@
           ok = answers[i] === q.truth;
           card.querySelectorAll("button.option").forEach((b) => { const v = b.dataset.tf === "1"; if (v === q.truth) b.classList.add("correct"); else if (v === answers[i]) b.classList.add("wrong"); });
         } else {
-          ok = answerMatches(answers[i] || "", q.t.term);
+          ok = typedOk(c, q.t, answers[i] || "");
         }
         card.querySelectorAll("button, input").forEach((el) => (el.disabled = true));
         card.classList.add(ok ? "graded-good" : "graded-bad");
@@ -580,7 +586,8 @@
       view.onclick = (e) => { if (e.target.closest("[data-go]")) play(); };
     }
     function play() {
-      const pairs = sample(c.terms, Math.min(6, c.terms.length));
+      const pairs = [];
+      for (const t of shuffle(c.terms)) { if (pairs.length < 6 && !pairs.some((p) => clashes(p, t))) pairs.push(t); }
       const tiles = shuffle(pairs.flatMap((t, i) => [{ id: i, text: t.term }, { id: i, text: t.definition }]));
       let sel = null, left = pairs.length, penalty = 0;
       const t0 = performance.now();
