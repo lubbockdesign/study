@@ -637,6 +637,17 @@
       ],
       "answer": "Network administrator.",
       "explanation": "Network roles design and maintain computer networks and keep connectivity reliable."
+    },
+    {
+      "question": "Which device connects local devices and manages data traffic in a network?",
+      "choices": [
+        "Router",
+        "Switch",
+        "Modem",
+        "Hard drive"
+      ],
+      "answer": "Switch",
+      "explanation": "A switch connects devices within a local network and forwards data only to the device it's meant for. A router directs traffic between networks, not between local devices."
     }
   ]
 }
