@@ -258,6 +258,42 @@
     {
       "term": "transportation management software",
       "definition": "a system for planning and executing the physical movement of goods"
+    },
+    {
+      "term": "agile methodology",
+      "definition": "a flexible way of developing software that focuses on small, quick improvements instead of doing everything at once"
+    },
+    {
+      "term": "DevOps methodology",
+      "definition": "a way for developers and IT teams to work together more closely to create and release software faster"
+    },
+    {
+      "term": "off-the-shelf software",
+      "definition": "ready-made software that you can buy or subscribe to, like apps for word processing or organizing photos"
+    },
+    {
+      "term": "open-source software",
+      "definition": "software that is free for anyone to use, change, and share; examples include Linux and Mozilla Firefox"
+    },
+    {
+      "term": "proprietary software",
+      "definition": "software that is owned by a company, requires payment to use it, and cannot be changed or shared; examples include Microsoft Office and Adobe Photoshop"
+    },
+    {
+      "term": "software as a service (SaaS)",
+      "definition": "software you use over the internet instead of installing it on your computer; you usually pay a subscription to use it, like Microsoft 365 or Salesforce"
+    },
+    {
+      "term": "software development",
+      "definition": "the process of creating computer programs and apps that help you do things on a computer"
+    },
+    {
+      "term": "software development life cycle (SDLC)",
+      "definition": "the steps involved in creating software, from planning and making it to testing and using it"
+    },
+    {
+      "term": "waterfall methodology",
+      "definition": "a step-by-step method for developing software, where each stage must be completed before the next one starts"
     }
   ],
   "questions": [
