@@ -96,6 +96,51 @@
       "term": "process",
       "definition": "A set of interrelated or interacting activities that transform inputs into outputs. A process takes one or more inputs and turns them into outputs. Processes define the arrangement of actions and their dependencies.",
       "unit": "ITIL"
+    },
+    {
+      "term": "PESTLE (also PESTEL)",
+      "definition": "A framework used to analyze external factors: political, economic, social, technological, legal, and environmental. (Slide names the framework; the six factor names are from the diagram.)",
+      "unit": "ITIL"
+    },
+    {
+      "term": "guiding principles",
+      "definition": "The seven ITIL 4 guiding principles: focus on value; start where you are; progress iteratively with feedback; collaborate and promote visibility; think and work holistically; keep it simple and practical; optimize and automate. (From slide, names only; no definitions given on the slide.)",
+      "unit": "ITIL"
+    },
+    {
+      "term": "service value chain",
+      "definition": "An operating model showing how an organization's activities connect to create value. Demand is engaged, then the organization plans, designs and transitions, obtains or builds, and delivers and supports, producing products and services that deliver value. Improve runs across the whole chain and feeds back into it. (Slide shows the diagram and activity names but no definition; this summary is written from the diagram.)",
+      "unit": "ITIL"
+    },
+    {
+      "term": "plan",
+      "definition": "Ensures a shared understanding of the vision, current status, and improvement direction for all four dimensions and all products and services across the organization.",
+      "unit": "ITIL"
+    },
+    {
+      "term": "improve",
+      "definition": "Making certain continual improvement of products, services, and practices across all value chain activities and the four dimensions of service management.",
+      "unit": "ITIL"
+    },
+    {
+      "term": "engage",
+      "definition": "To provide a good understanding of stakeholder needs, transparency, and continual engagement and good relationships with all stakeholders.",
+      "unit": "ITIL"
+    },
+    {
+      "term": "design and transition",
+      "definition": "To ensure that products and services continually meet stakeholder expectations for quality, costs, and time to market.",
+      "unit": "ITIL"
+    },
+    {
+      "term": "obtain/build",
+      "definition": "The purpose is to ensure that service components are available when and where they are needed, and meet agreed specifications.",
+      "unit": "ITIL"
+    },
+    {
+      "term": "deliver and support",
+      "definition": "The purpose is to ensure that services are delivered and supported according to agreed specifications and stakeholders' expectations.",
+      "unit": "ITIL"
     }
   ],
   "questions": []
