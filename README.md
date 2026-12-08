@@ -11,6 +11,7 @@ A Quizlet-style study site for the key terms of each WGU course: flashcards, lea
 - **Test**: an exam-style mix of multiple choice, true/false and written questions, graded at the end with a review of every miss.
 - **Questions**: practice exam-style questions for courses that have them, with explanations after each answer and a retry of the ones you missed. They can also be mixed into Test.
 - **Match**: pair 6 terms with their definitions against the clock.
+- **Module filter**: courses whose terms are tagged with a `unit` show a filter for studying one module at a time; your choice is remembered.
 - **Terms**: search every term and see how well you know each one.
 
 Stars, mastery and best scores are saved in your browser (localStorage), so they're kept per device.

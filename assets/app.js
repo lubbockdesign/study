@@ -50,7 +50,7 @@
 
   /* ---------- per-browser progress ---------- */
   const STORE_KEY = "wgu-study-deck:v1";
-  let store = { stars: {}, mastery: {}, best: {}, theme: null };
+  let store = { stars: {}, mastery: {}, best: {}, unit: {}, theme: null };
   try { Object.assign(store, JSON.parse(localStorage.getItem(STORE_KEY)) || {}); } catch (e) { /* storage unavailable */ }
   const save = () => { try { localStorage.setItem(STORE_KEY, JSON.stringify(store)); } catch (e) { /* ignore */ } };
 
@@ -128,6 +128,7 @@
         c.id = id;
         c.terms = (c.terms || []).filter((t) => t && t.term && t.definition);
         c.questions = (c.questions || []).filter((q) => q && q.question && Array.isArray(q.choices) && q.choices.includes(q.answer));
+        c.allTerms = c.terms; c.allQuestions = c.questions;
         return c;
       } catch (e) {
         console.warn("Failed to load course", id, e);
@@ -143,6 +144,7 @@
     const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean).map(decodeURIComponent);
     window.scrollTo(0, 0);
     if (parts[0] === "course" && courses[parts[1]]) {
+      applyUnit(courses[parts[1]]);
       const mode = modesFor(courses[parts[1]]).some((m) => m[0] === parts[2]) ? parts[2] : "flashcards";
       renderCourse(courses[parts[1]], mode);
     } else {
@@ -151,7 +153,24 @@
   }
 
   /* ---------- home ---------- */
+  /** Units (modules) in a course, in the order they first appear. */
+  function unitsOf(c) {
+    const u = [];
+    [...c.allTerms, ...c.allQuestions].forEach((x) => { if (x.unit && !u.includes(x.unit)) u.push(x.unit); });
+    return u;
+  }
+  /** Narrows c.terms / c.questions to the unit chosen for this course; every study mode reads those. */
+  function applyUnit(c, all) {
+    store.unit = store.unit || {};
+    let unit = all ? null : store.unit[c.id];
+    if (unit && !unitsOf(c).includes(unit)) unit = null;
+    c.unit = unit;
+    c.terms = unit ? c.allTerms.filter((t) => t.unit === unit) : c.allTerms;
+    c.questions = unit ? c.allQuestions.filter((q) => q.unit === unit) : c.allQuestions;
+  }
+
   function renderHome() {
+    courseOrder.forEach((id) => applyUnit(courses[id], true));
     document.title = "WGU Study Deck";
     const cards = courseOrder.map((id) => {
       const c = courses[id];
@@ -183,8 +202,15 @@
         <h1 style="margin-top:8px">${esc(c.title || c.id)}</h1>
         <p class="muted" style="margin:0">${c.terms.length} terms${c.questions.length ? ` · ${c.questions.length} practice questions` : ""} · ${masteredPct(c)}% mastered</p>
       </div>
+      ${unitsOf(c).length > 1 ? `<div class="toolbar units"><span class="small muted" style="font-weight:600">Module:</span>
+        <button class="chip ${!c.unit ? "on" : ""}" data-unit="">All (${c.allTerms.length})</button>
+        ${unitsOf(c).map((u) => `<button class="chip ${c.unit === u ? "on" : ""}" data-unit="${esc(u)}">${esc(u)} (${c.allTerms.filter((t) => t.unit === u).length})</button>`).join("")}</div>` : ""}
       <nav class="modes" style="--n:${modesFor(c).length}">${modesFor(c).map(([m, label, icon]) => `<a class="mode ${m === mode ? "active" : ""}" href="#/course/${encodeURIComponent(c.id)}/${m}">${icon}<span>${label}</span></a>`).join("")}</nav>
       <section id="view"></section>`;
+    app.querySelectorAll("[data-unit]").forEach((b) => (b.onclick = () => {
+      store.unit[c.id] = b.dataset.unit || null; save();
+      route();
+    }));
     const view = document.getElementById("view");
     if (mode === "questions") return viewQuestions(c, view);
     if (!c.terms.length) { view.innerHTML = `<div class="panel empty"><p class="muted">This course has no terms yet.</p></div>`; return; }

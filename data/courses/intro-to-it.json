@@ -5,295 +5,393 @@
   "terms": [
     {
       "term": "agile model",
-      "definition": "organizational approach emphasizing flexibility, iteration, and rapid response to change"
+      "definition": "organizational approach emphasizing flexibility, iteration, and rapid response to change",
+      "unit": "IT foundations"
     },
     {
       "term": "analyst",
-      "definition": "a professional who evaluates business needs and recommends technology solutions"
+      "definition": "a professional who evaluates business needs and recommends technology solutions",
+      "unit": "IT foundations"
     },
     {
       "term": "application",
-      "definition": "software program designed to perform specific tasks such as word processing, data analysis, or communication"
+      "definition": "software program designed to perform specific tasks such as word processing, data analysis, or communication",
+      "unit": "IT foundations"
     },
     {
       "term": "artificial intelligence (AI)",
-      "definition": "technology that enables computers to simulate human intelligence and learning"
+      "definition": "technology that enables computers to simulate human intelligence and learning",
+      "unit": "IT foundations"
     },
     {
       "term": "business analyst",
-      "definition": "a specialist who bridges the gap between business needs and IT capabilities"
+      "definition": "a specialist who bridges the gap between business needs and IT capabilities",
+      "unit": "IT foundations"
     },
     {
       "term": "business process",
-      "definition": "a sequence of activities that achieve a specific organizational goal"
+      "definition": "a sequence of activities that achieve a specific organizational goal",
+      "unit": "IT foundations"
     },
     {
       "term": "chain of command",
-      "definition": "the line of authority extending from top to bottom of an organization"
+      "definition": "the line of authority extending from top to bottom of an organization",
+      "unit": "IT foundations"
     },
     {
       "term": "chief artificial intelligence officer (CAIO)",
-      "definition": "the executive leading AI strategy and implementation"
+      "definition": "the executive leading AI strategy and implementation",
+      "unit": "IT foundations"
     },
     {
       "term": "chief data officer (CDO)",
-      "definition": "the executive overseeing data strategy, governance, and analytics"
+      "definition": "the executive overseeing data strategy, governance, and analytics",
+      "unit": "IT foundations"
     },
     {
       "term": "chief information officer (CIO)",
-      "definition": "the executive responsible for IT strategy and alignment with business goals"
+      "definition": "the executive responsible for IT strategy and alignment with business goals",
+      "unit": "IT foundations"
     },
     {
       "term": "chief security officer (CSO)",
-      "definition": "the executive responsible for the organization's security strategy and implementation"
+      "definition": "the executive responsible for the organization's security strategy and implementation",
+      "unit": "IT foundations"
     },
     {
       "term": "chief technology officer (CTO)",
-      "definition": "the executive focused on technological innovation and infrastructure"
+      "definition": "the executive focused on technological innovation and infrastructure",
+      "unit": "IT foundations"
     },
     {
       "term": "cloud computing",
-      "definition": "delivery of computing services over the internet, including storage, processing, and applications"
+      "definition": "delivery of computing services over the internet, including storage, processing, and applications",
+      "unit": "IT foundations"
     },
     {
       "term": "customer relationship management (CRM)",
-      "definition": "systems for managing all company interactions with current and potential customers"
+      "definition": "systems for managing all company interactions with current and potential customers",
+      "unit": "IT foundations"
     },
     {
       "term": "cybersecurity",
-      "definition": "the practice of protecting IT systems, networks, and data from unauthorized access, cyber threats, and attacks"
+      "definition": "the practice of protecting IT systems, networks, and data from unauthorized access, cyber threats, and attacks",
+      "unit": "IT foundations"
     },
     {
       "term": "data",
-      "definition": "raw facts, figures, or symbols without context, serving as an input for IT systems"
+      "definition": "raw facts, figures, or symbols without context, serving as an input for IT systems",
+      "unit": "IT foundations"
     },
     {
       "term": "database",
-      "definition": "an organized collection of structured data that allows for efficient storage, retrieval, and management of information"
+      "definition": "an organized collection of structured data that allows for efficient storage, retrieval, and management of information",
+      "unit": "IT foundations"
     },
     {
       "term": "database analyst",
-      "definition": "a professional who manages and optimizes database systems"
+      "definition": "a professional who manages and optimizes database systems",
+      "unit": "IT foundations"
     },
     {
       "term": "database management",
-      "definition": "the practice of organizing, storing, and retrieving data efficiently and securely"
+      "definition": "the practice of organizing, storing, and retrieving data efficiently and securely",
+      "unit": "IT foundations"
     },
     {
       "term": "decentralized structure",
-      "definition": "an organization where decision-making authority is distributed across various levels"
+      "definition": "an organization where decision-making authority is distributed across various levels",
+      "unit": "IT foundations"
     },
     {
       "term": "electronic health record (EHR)",
-      "definition": "a digital version of a patient's medical history, maintained over time"
+      "definition": "a digital version of a patient's medical history, maintained over time",
+      "unit": "IT foundations"
     },
     {
       "term": "engineer",
-      "definition": "a professional who designs and builds technology solutions"
+      "definition": "a professional who designs and builds technology solutions",
+      "unit": "IT foundations"
     },
     {
       "term": "enterprise resource planning (ERP)",
-      "definition": "the integrated management of main business processes, often in real time"
+      "definition": "the integrated management of main business processes, often in real time",
+      "unit": "IT foundations"
     },
     {
       "term": "flat structure",
-      "definition": "an organization with few or no levels of middle management between staff and executives"
+      "definition": "an organization with few or no levels of middle management between staff and executives",
+      "unit": "IT foundations"
     },
     {
       "term": "first-line manager",
-      "definition": "the supervisor directly overseeing day-to-day operations and staff"
+      "definition": "the supervisor directly overseeing day-to-day operations and staff",
+      "unit": "IT foundations"
     },
     {
       "term": "functional structure",
-      "definition": "organization divided into departments based on specialized functions"
+      "definition": "organization divided into departments based on specialized functions",
+      "unit": "IT foundations"
     },
     {
       "term": "hardware",
-      "definition": "physical components of a computer system, such as processors, memory, storage devices, and networking equipment"
+      "definition": "physical components of a computer system, such as processors, memory, storage devices, and networking equipment",
+      "unit": "IT foundations"
     },
     {
       "term": "IT support",
-      "definition": "a specialist who provides first-line technical support to users"
+      "definition": "a specialist who provides first-line technical support to users",
+      "unit": "IT foundations"
     },
     {
       "term": "hierarchical structure",
-      "definition": "a traditional pyramid-shaped organization with clear levels of authority"
+      "definition": "a traditional pyramid-shaped organization with clear levels of authority",
+      "unit": "IT foundations"
     },
     {
       "term": "human resource management (HRM)",
-      "definition": "the process of managing a company's workforce, including recruiting, hiring, training, and supporting employees"
+      "definition": "the process of managing a company's workforce, including recruiting, hiring, training, and supporting employees",
+      "unit": "IT foundations"
     },
     {
       "term": "information",
-      "definition": "processed and organized data that provides meaningful insights for decision-making"
+      "definition": "processed and organized data that provides meaningful insights for decision-making",
+      "unit": "IT foundations"
     },
     {
       "term": "information assurance",
-      "definition": "measures to protect and defend information systems by ensuring availability, integrity, and confidentiality"
+      "definition": "measures to protect and defend information systems by ensuring availability, integrity, and confidentiality",
+      "unit": "IT foundations"
     },
     {
       "term": "information technology (IT)",
-      "definition": "a broad field encompassing hardware, software, networks, and systems that manage and process data to support business operations"
+      "definition": "a broad field encompassing hardware, software, networks, and systems that manage and process data to support business operations",
+      "unit": "IT foundations"
     },
     {
       "term": "insourcing",
-      "definition": "the practice of using internal staff for IT functions"
+      "definition": "the practice of using internal staff for IT functions",
+      "unit": "IT foundations"
     },
     {
       "term": "IT director",
-      "definition": "a senior manager overseeing specific IT functions or departments"
+      "definition": "a senior manager overseeing specific IT functions or departments",
+      "unit": "IT foundations"
     },
     {
       "term": "IT governance",
-      "definition": "a framework for managing IT operations and investments to support organizational goals"
+      "definition": "a framework for managing IT operations and investments to support organizational goals",
+      "unit": "IT foundations"
     },
     {
       "term": "IT manager",
-      "definition": "a middle manager who oversees specific IT teams or projects, ensuring that strategies are turned into practical tasks and operations"
+      "definition": "a middle manager who oversees specific IT teams or projects, ensuring that strategies are turned into practical tasks and operations",
+      "unit": "IT foundations"
     },
     {
       "term": "IT systems",
-      "definition": "integrated sets of hardware, software, and networks that facilitate business processes, communication, and data management"
+      "definition": "integrated sets of hardware, software, and networks that facilitate business processes, communication, and data management",
+      "unit": "IT foundations"
     },
     {
       "term": "learning management system (LMS)",
-      "definition": "software for administering, documenting, and delivering educational courses"
+      "definition": "software for administering, documenting, and delivering educational courses",
+      "unit": "IT foundations"
     },
     {
       "term": "line manager",
-      "definition": "the supervisor directly overseeing day-to-day operations and staff"
+      "definition": "the supervisor directly overseeing day-to-day operations and staff",
+      "unit": "IT foundations"
     },
     {
       "term": "matrix structure",
-      "definition": "an organization where employees report to multiple managers (e.g., functional and project)"
+      "definition": "an organization where employees report to multiple managers (e.g., functional and project)",
+      "unit": "IT foundations"
     },
     {
       "term": "middle manager",
-      "definition": "the leader who implements strategies and manages operational teams"
+      "definition": "the leader who implements strategies and manages operational teams",
+      "unit": "IT foundations"
     },
     {
       "term": "network",
-      "definition": "a system of interconnected computers and devices that enable communication and data sharing"
+      "definition": "a system of interconnected computers and devices that enable communication and data sharing",
+      "unit": "IT foundations"
     },
     {
       "term": "network engineer",
-      "definition": "an expert who designs and maintains computer networks"
+      "definition": "an expert who designs and maintains computer networks",
+      "unit": "IT foundations"
     },
     {
       "term": "networking",
-      "definition": "the practice of connecting computers and devices to share resources and communicate"
+      "definition": "the practice of connecting computers and devices to share resources and communicate",
+      "unit": "IT foundations"
     },
     {
       "term": "operating system (OS)",
-      "definition": "core software that manages a computer's hardware and provides an interface for users and applications"
+      "definition": "core software that manages a computer's hardware and provides an interface for users and applications",
+      "unit": "IT foundations"
     },
     {
       "term": "organizational chart",
-      "definition": "a visual representation of how an organization is structured and how roles relate to each other"
+      "definition": "a visual representation of how an organization is structured and how roles relate to each other",
+      "unit": "IT foundations"
     },
     {
       "term": "organizational structure",
-      "definition": "a framework that determines how work activities and reporting relationships are coordinated"
+      "definition": "a framework that determines how work activities and reporting relationships are coordinated",
+      "unit": "IT foundations"
     },
     {
       "term": "outsourcing",
-      "definition": "the practice of contracting external providers for IT services"
+      "definition": "the practice of contracting external providers for IT services",
+      "unit": "IT foundations"
     },
     {
       "term": "point of sale (POS)",
-      "definition": "where a retail transaction is completed"
+      "definition": "where a retail transaction is completed",
+      "unit": "IT foundations"
     },
     {
       "term": "product manager",
-      "definition": "a leader responsible for specific technology product development"
+      "definition": "a leader responsible for specific technology product development",
+      "unit": "IT foundations"
     },
     {
       "term": "project manager",
-      "definition": "a professional coordinating specific IT initiatives and deliverables"
+      "definition": "a professional coordinating specific IT initiatives and deliverables",
+      "unit": "IT foundations"
     },
     {
       "term": "project-based structure",
-      "definition": "an organization where teams are formed around specific projects or initiatives"
+      "definition": "an organization where teams are formed around specific projects or initiatives",
+      "unit": "IT foundations"
     },
     {
       "term": "reporting relationship",
-      "definition": "the formal line of accountability between supervisor and subordinate"
+      "definition": "the formal line of accountability between supervisor and subordinate",
+      "unit": "IT foundations"
     },
     {
       "term": "security analyst",
-      "definition": "a specialist who protects systems and data from cyber threats"
+      "definition": "a specialist who protects systems and data from cyber threats",
+      "unit": "IT foundations"
     },
     {
       "term": "security engineer",
-      "definition": "a specialist who implements cybersecurity measures"
+      "definition": "a specialist who implements cybersecurity measures",
+      "unit": "IT foundations"
     },
     {
       "term": "software",
-      "definition": "programs and applications that instruct hardware on how to perform specific tasks"
+      "definition": "programs and applications that instruct hardware on how to perform specific tasks",
+      "unit": "IT foundations"
     },
     {
       "term": "span of control",
-      "definition": "the number of subordinates a manager directly oversees"
+      "definition": "the number of subordinates a manager directly oversees",
+      "unit": "IT foundations"
     },
     {
       "term": "supply chain management (SCM)",
-      "definition": "the process of managing the flow of goods and services, from raw materials to the final product delivered to the customer"
+      "definition": "the process of managing the flow of goods and services, from raw materials to the final product delivered to the customer",
+      "unit": "IT foundations"
     },
     {
       "term": "systems analyst",
-      "definition": "an expert who designs and implements information systems solutions"
+      "definition": "an expert who designs and implements information systems solutions",
+      "unit": "IT foundations"
     },
     {
       "term": "team lead",
-      "definition": "a technical supervisor guiding specific development or support teams"
+      "definition": "a technical supervisor guiding specific development or support teams",
+      "unit": "IT foundations"
     },
     {
       "term": "technician",
-      "definition": "a professional who provides hands-on technical support and maintenance"
+      "definition": "a professional who provides hands-on technical support and maintenance",
+      "unit": "IT foundations"
     },
     {
       "term": "top-level manager",
-      "definition": "the executive responsible for organization-wide strategy and decision-making"
+      "definition": "the executive responsible for organization-wide strategy and decision-making",
+      "unit": "IT foundations"
     },
     {
       "term": "transportation management software",
-      "definition": "a system for planning and executing the physical movement of goods"
+      "definition": "a system for planning and executing the physical movement of goods",
+      "unit": "IT foundations"
     },
     {
       "term": "agile methodology",
-      "definition": "a flexible way of developing software that focuses on small, quick improvements instead of doing everything at once"
+      "definition": "a flexible way of developing software that focuses on small, quick improvements instead of doing everything at once",
+      "unit": "Software"
     },
     {
       "term": "DevOps methodology",
-      "definition": "a way for developers and IT teams to work together more closely to create and release software faster"
+      "definition": "a way for developers and IT teams to work together more closely to create and release software faster",
+      "unit": "Software"
     },
     {
       "term": "off-the-shelf software",
-      "definition": "ready-made software that you can buy or subscribe to, like apps for word processing or organizing photos"
+      "definition": "ready-made software that you can buy or subscribe to, like apps for word processing or organizing photos",
+      "unit": "Software"
     },
     {
       "term": "open-source software",
-      "definition": "software that is free for anyone to use, change, and share; examples include Linux and Mozilla Firefox"
+      "definition": "software that is free for anyone to use, change, and share; examples include Linux and Mozilla Firefox",
+      "unit": "Software"
     },
     {
       "term": "proprietary software",
-      "definition": "software that is owned by a company, requires payment to use it, and cannot be changed or shared; examples include Microsoft Office and Adobe Photoshop"
+      "definition": "software that is owned by a company, requires payment to use it, and cannot be changed or shared; examples include Microsoft Office and Adobe Photoshop",
+      "unit": "Software"
     },
     {
       "term": "software as a service (SaaS)",
-      "definition": "software you use over the internet instead of installing it on your computer; you usually pay a subscription to use it, like Microsoft 365 or Salesforce"
+      "definition": "software you use over the internet instead of installing it on your computer; you usually pay a subscription to use it, like Microsoft 365 or Salesforce",
+      "unit": "Software"
     },
     {
       "term": "software development",
-      "definition": "the process of creating computer programs and apps that help you do things on a computer"
+      "definition": "the process of creating computer programs and apps that help you do things on a computer",
+      "unit": "Software"
     },
     {
       "term": "software development life cycle (SDLC)",
-      "definition": "the steps involved in creating software, from planning and making it to testing and using it"
+      "definition": "the steps involved in creating software, from planning and making it to testing and using it",
+      "unit": "Software"
     },
     {
       "term": "waterfall methodology",
-      "definition": "a step-by-step method for developing software, where each stage must be completed before the next one starts"
+      "definition": "a step-by-step method for developing software, where each stage must be completed before the next one starts",
+      "unit": "Software"
+    },
+    {
+      "term": "service provider",
+      "definition": "the role an organization takes on when providing services; the provider can be external to the consumer's organization, or they can both be part of the same organization",
+      "unit": "ITIL"
+    },
+    {
+      "term": "service consumer",
+      "definition": "the people who use a service in different ways; the 3 types are customer, user, and sponsor",
+      "unit": "ITIL"
+    },
+    {
+      "term": "customer",
+      "definition": "a person who defines the requirements for a service and takes responsibility for the outcomes of service consumption",
+      "unit": "ITIL"
+    },
+    {
+      "term": "user",
+      "definition": "a person who uses the services",
+      "unit": "ITIL"
+    },
+    {
+      "term": "sponsor",
+      "definition": "a person who approves budget for service consumption",
+      "unit": "ITIL"
     }
   ],
   "questions": [
@@ -306,7 +404,8 @@
         "Technical support"
       ],
       "answer": "Cloud computing",
-      "explanation": "Cloud computing uses virtualized resources to provide scalable and flexible services."
+      "explanation": "Cloud computing uses virtualized resources to provide scalable and flexible services.",
+      "unit": "IT foundations"
     },
     {
       "question": "Which area of IT protects an organization's data from unauthorized access and ensures data integrity?",
@@ -317,7 +416,8 @@
         "Cybersecurity and information assurance"
       ],
       "answer": "Cybersecurity and information assurance",
-      "explanation": "These areas focus on protecting data from unauthorized access and ensuring data integrity."
+      "explanation": "These areas focus on protecting data from unauthorized access and ensuring data integrity.",
+      "unit": "IT foundations"
     },
     {
       "question": "A company wants to study customer purchase patterns to improve marketing strategies. Which area of IT should the company use?",
@@ -328,7 +428,8 @@
         "Artificial intelligence and data analytics"
       ],
       "answer": "Artificial intelligence and data analytics",
-      "explanation": "This area uses algorithms and statistical methods to analyze data and derive insights, such as customer purchase patterns."
+      "explanation": "This area uses algorithms and statistical methods to analyze data and derive insights, such as customer purchase patterns.",
+      "unit": "IT foundations"
     },
     {
       "question": "A multinational corporation is downsizing and needs to strategically optimize its IT operations to reduce costs and improve efficiency. Which area should it prioritize to ensure effective management and alignment of IT resources with business goals?",
@@ -339,7 +440,8 @@
         "IT support and help desk"
       ],
       "answer": "IT governance and management",
-      "explanation": "This area ensures the alignment of IT resources with business goals, which is key for strategic optimization."
+      "explanation": "This area ensures the alignment of IT resources with business goals, which is key for strategic optimization.",
+      "unit": "IT foundations"
     },
     {
       "question": "Which area of IT involves the development and maintenance of applications and programs?",
@@ -350,7 +452,8 @@
         "Software"
       ],
       "answer": "Software",
-      "explanation": "Software development involves creating and maintaining applications and programs."
+      "explanation": "Software development involves creating and maintaining applications and programs.",
+      "unit": "IT foundations"
     },
     {
       "question": "Which task in an organization's IT infrastructure is commonly completed with AI?",
@@ -361,7 +464,8 @@
         "Managing user accounts and permissions"
       ],
       "answer": "Monitoring and predicting system performance issues",
-      "explanation": "AI is well-suited for analyzing system data to predict and identify potential performance issues."
+      "explanation": "AI is well-suited for analyzing system data to predict and identify potential performance issues.",
+      "unit": "IT foundations"
     },
     {
       "question": "Which software is commonly used to enhance analyses in strategic decision-making processes?",
@@ -372,7 +476,8 @@
         "Human resources information systems"
       ],
       "answer": "Business intelligence tools",
-      "explanation": "Business intelligence (BI) tools are specifically designed to analyze data and enhance strategic decision-making processes."
+      "explanation": "Business intelligence (BI) tools are specifically designed to analyze data and enhance strategic decision-making processes.",
+      "unit": "IT foundations"
     },
     {
       "question": "Which statement explains the difference between data and information in an IT context?",
@@ -383,7 +488,8 @@
         "Data is processed insight, while information is raw, unorganized facts."
       ],
       "answer": "Data is raw input, while information is the organized output used for decision-making.",
-      "explanation": "Data consists of unprocessed facts; information is processed, contextualized, and supports decisions."
+      "explanation": "Data consists of unprocessed facts; information is processed, contextualized, and supports decisions.",
+      "unit": "IT foundations"
     },
     {
       "question": "Which type of business intelligence tools are used for exploring upcoming trends?",
@@ -394,7 +500,8 @@
         "Descriptive analytic tools"
       ],
       "answer": "Predictive analytic tools",
-      "explanation": "Predictive analytics is used to make predictions about future trends based on historical data."
+      "explanation": "Predictive analytics is used to make predictions about future trends based on historical data.",
+      "unit": "IT foundations"
     },
     {
       "question": "A company needs to ensure its financial records are secure, accessible, and integrated with payroll and tax reporting systems. Which type of software meets this need?",
@@ -405,7 +512,8 @@
         "Database management systems"
       ],
       "answer": "Accounting software",
-      "explanation": "Accounting software is designed to manage financial records and can often integrate with payroll and tax reporting systems."
+      "explanation": "Accounting software is designed to manage financial records and can often integrate with payroll and tax reporting systems.",
+      "unit": "IT foundations"
     },
     {
       "question": "Which combination lists components commonly integrated to form an IT system in an organization?",
@@ -416,7 +524,8 @@
         "Hardware, software, and networks."
       ],
       "answer": "Hardware, software, and networks.",
-      "explanation": "These core components work together to store, process, and transmit data."
+      "explanation": "These core components work together to store, process, and transmit data.",
+      "unit": "IT foundations"
     },
     {
       "question": "What is the function of enterprise resource planning (ERP) systems in financial processes?",
@@ -427,7 +536,8 @@
         "To store customer feedback for marketing purposes"
       ],
       "answer": "To facilitate accurate budgeting and forecasting",
-      "explanation": "ERP systems help in financial processes by providing tools for budgeting and forecasting."
+      "explanation": "ERP systems help in financial processes by providing tools for budgeting and forecasting.",
+      "unit": "IT foundations"
     },
     {
       "question": "Which improvement in healthcare is the result of information technology?",
@@ -438,7 +548,8 @@
         "The use of advanced imaging technologies leads to enhanced diagnostic accuracy."
       ],
       "answer": "Health data can be securely shared with specialists for faster treatment coordination.",
-      "explanation": "IT enables secure sharing of health data, which improves treatment coordination."
+      "explanation": "IT enables secure sharing of health data, which improves treatment coordination.",
+      "unit": "IT foundations"
     },
     {
       "question": "Which IT application is used to support finance and accounting?",
@@ -449,7 +560,8 @@
         "Learning management system"
       ],
       "answer": "Enterprise resource planning",
-      "explanation": "ERP systems often include finance and accounting modules to support these business functions."
+      "explanation": "ERP systems often include finance and accounting modules to support these business functions.",
+      "unit": "IT foundations"
     },
     {
       "question": "Which area of IT is focused on protecting digital assets from unauthorized access and attacks?",
@@ -460,7 +572,8 @@
         "Database management."
       ],
       "answer": "Cybersecurity and information assurance.",
-      "explanation": "This area implements controls such as encryption and firewalls to safeguard systems and data."
+      "explanation": "This area implements controls such as encryption and firewalls to safeguard systems and data.",
+      "unit": "IT foundations"
     },
     {
       "question": "Which technology supports customer relationship management (CRM) to personalize interactions?",
@@ -471,7 +584,8 @@
         "CRM platforms that track customer history and preferences."
       ],
       "answer": "CRM platforms that track customer history and preferences.",
-      "explanation": "These systems centralize interactions and enable tailored communication."
+      "explanation": "These systems centralize interactions and enable tailored communication.",
+      "unit": "IT foundations"
     },
     {
       "question": "How does the role of a CTO in a start-up with a flat structure differ from a CTO in a hierarchical organization?",
@@ -482,7 +596,8 @@
         "CTOs in flat structures often have broader responsibilities and direct involvement in daily operations."
       ],
       "answer": "CTOs in flat structures often have broader responsibilities and direct involvement in daily operations.",
-      "explanation": "In a flat structure, leaders like CTOs typically wear multiple hats and are more hands-on."
+      "explanation": "In a flat structure, leaders like CTOs typically wear multiple hats and are more hands-on.",
+      "unit": "IT foundations"
     },
     {
       "question": "How are IT roles structured within a matrix organization?",
@@ -493,7 +608,8 @@
         "IT roles are isolated within the IT department with no cross-functional reporting."
       ],
       "answer": "IT roles collaborate across departments and report to both functional and project managers.",
-      "explanation": "This is the defining feature of a matrix organization."
+      "explanation": "This is the defining feature of a matrix organization.",
+      "unit": "IT foundations"
     },
     {
       "question": "Which IT capability enhances supply chain management (SCM) by reducing stockouts and excess inventory?",
@@ -504,7 +620,8 @@
         "Real-time inventory tracking and logistics optimization tools."
       ],
       "answer": "Real-time inventory tracking and logistics optimization tools.",
-      "explanation": "These tools improve visibility and decision-making across the supply chain."
+      "explanation": "These tools improve visibility and decision-making across the supply chain.",
+      "unit": "IT foundations"
     },
     {
       "question": "A telecommunications company is restructuring its IT department to support customer service operations better. The company wants to ensure customer information is managed efficiently and securely. Which IT role is primarily responsible for providing the support for the telecommunications company?",
@@ -515,7 +632,8 @@
         "IT support technician"
       ],
       "answer": "Information security analyst",
-      "explanation": "Information security analysts ensure that customer information is managed securely, which is key for customer service operations."
+      "explanation": "Information security analysts ensure that customer information is managed securely, which is key for customer service operations.",
+      "unit": "IT foundations"
     },
     {
       "question": "A media company is developing a new digital content platform and needs to ensure seamless customer interactions with the platform. Which IT role is primarily responsible for achieving this goal?",
@@ -526,7 +644,8 @@
         "UX designer"
       ],
       "answer": "UX designer",
-      "explanation": "UX designers are responsible for ensuring that digital platforms are user-friendly and provide seamless customer interactions."
+      "explanation": "UX designers are responsible for ensuring that digital platforms are user-friendly and provide seamless customer interactions.",
+      "unit": "IT foundations"
     },
     {
       "question": "Which benefit describes how enterprise resource planning (ERP) systems support core operations?",
@@ -537,7 +656,8 @@
         "They encrypt all internet traffic leaving the organization."
       ],
       "answer": "They centralize data and streamline workflows across departments.",
-      "explanation": "ERP integrates functions to improve reporting and coordination."
+      "explanation": "ERP integrates functions to improve reporting and coordination.",
+      "unit": "IT foundations"
     },
     {
       "question": "A multinational corporation is implementing a centralized technology assistance center to improve support efficiency across its global offices. Which role is primarily responsible for coordinating the new center?",
@@ -548,7 +668,8 @@
         "Content strategist"
       ],
       "answer": "IT service manager",
-      "explanation": "IT service managers are responsible for overseeing and coordinating technology assistance centers."
+      "explanation": "IT service managers are responsible for overseeing and coordinating technology assistance centers.",
+      "unit": "IT foundations"
     },
     {
       "question": "A start-up is improving its software development through structured project management. Which role is responsible for coordinating project activities, managing timelines, and addressing obstacles faced by the development team?",
@@ -559,7 +680,8 @@
         "Product owner"
       ],
       "answer": "Project manager",
-      "explanation": "Project managers coordinate specific initiatives: they plan activities, manage timelines, and remove obstacles for the team."
+      "explanation": "Project managers coordinate specific initiatives: they plan activities, manage timelines, and remove obstacles for the team.",
+      "unit": "IT foundations"
     },
     {
       "question": "A media company is launching a new mobile application and needs to ensure it meets user expectations. Which IT role is responsible for gathering feedback to improve the app?",
@@ -570,7 +692,8 @@
         "Network security specialist"
       ],
       "answer": "Quality assurance tester",
-      "explanation": "Quality assurance testers check the app against user expectations and report issues and feedback so it can be improved."
+      "explanation": "Quality assurance testers check the app against user expectations and report issues and feedback so it can be improved.",
+      "unit": "IT foundations"
     },
     {
       "question": "Which feature distinguishes a hierarchical organizational structure?",
@@ -581,7 +704,8 @@
         "Employees report to multiple project managers."
       ],
       "answer": "A clear chain of command with centralized decision-making.",
-      "explanation": "A hierarchical structure is a pyramid with clear levels of authority. Few layers describes a flat structure; multiple managers describes a matrix."
+      "explanation": "A hierarchical structure is a pyramid with clear levels of authority. Few layers describes a flat structure; multiple managers describes a matrix.",
+      "unit": "IT foundations"
     },
     {
       "question": "A nonprofit organization is implementing a new system to better understand donor behavior. Which role is responsible for examining the facts gathered and providing insights to support fundraising strategies?",
@@ -592,7 +716,8 @@
         "IT specialist"
       ],
       "answer": "Data analyst",
-      "explanation": "Data analysts examine collected data and turn it into insights that support decisions."
+      "explanation": "Data analysts examine collected data and turn it into insights that support decisions.",
+      "unit": "IT foundations"
     },
     {
       "question": "Which leadership role is responsible for aligning technology strategy with business goals and overseeing IT budgets?",
@@ -603,7 +728,8 @@
         "Chief Information Officer (CIO)."
       ],
       "answer": "Chief Information Officer (CIO).",
-      "explanation": "The CIO is responsible for IT strategy and its alignment with business goals. The CTO focuses on technological innovation and infrastructure."
+      "explanation": "The CIO is responsible for IT strategy and its alignment with business goals. The CTO focuses on technological innovation and infrastructure.",
+      "unit": "IT foundations"
     },
     {
       "question": "A transportation company is implementing new technology to track vehicle performance in real time and improve fleet efficiency. Which role is responsible for connecting these monitoring devices with the company's existing digital infrastructure?",
@@ -614,7 +740,8 @@
         "Web developer"
       ],
       "answer": "Systems engineer",
-      "explanation": "Systems engineers design and integrate components so new devices work with existing systems."
+      "explanation": "Systems engineers design and integrate components so new devices work with existing systems.",
+      "unit": "IT foundations"
     },
     {
       "question": "What does the concept of span of control describe in an organizational structure?",
@@ -625,7 +752,8 @@
         "The formal process for resolving internal communication issues"
       ],
       "answer": "The number of direct reports a manager supervises",
-      "explanation": "Span of control is the number of subordinates a manager directly oversees. The authority path from top to bottom is the chain of command."
+      "explanation": "Span of control is the number of subordinates a manager directly oversees. The authority path from top to bottom is the chain of command.",
+      "unit": "IT foundations"
     },
     {
       "question": "Which operational role is matched to the responsibility described as \"Designs and maintains the organization's computer networks and ensures reliable connectivity\"?",
@@ -636,7 +764,8 @@
         "System administrator."
       ],
       "answer": "Network administrator.",
-      "explanation": "Network roles design and maintain computer networks and keep connectivity reliable."
+      "explanation": "Network roles design and maintain computer networks and keep connectivity reliable.",
+      "unit": "IT foundations"
     },
     {
       "question": "Which device connects local devices and manages data traffic in a network?",
@@ -647,7 +776,8 @@
         "Hard drive"
       ],
       "answer": "Switch",
-      "explanation": "A switch connects devices within a local network and forwards data only to the device it's meant for. A router directs traffic between networks, not between local devices."
+      "explanation": "A switch connects devices within a local network and forwards data only to the device it's meant for. A router directs traffic between networks, not between local devices.",
+      "unit": "IT foundations"
     }
   ]
 }
