@@ -189,7 +189,19 @@
         <h1>Your courses</h1>
         <p class="muted">Pick a course to review its key terms with flashcards, learn mode, practice tests and match.</p>
       </section>
-      ${courseOrder.length ? `<div class="course-grid">${cards}</div>` : `<div class="panel empty"><h2>No courses yet</h2><p class="muted">Add a course file to <code>data/courses/</code> and list it in <code>data/courses.json</code>.</p></div>`}`;
+      ${courseOrder.length ? `<div class="course-grid">${cards}</div>` : `<div class="panel empty"><h2>No courses yet</h2><p class="muted">Add a course file to <code>data/courses/</code> and list it in <code>data/courses.json</code>.</p></div>`}
+      <section class="hero" style="margin-top:36px">
+        <h1>Projects</h1>
+        <p class="muted">Hands-on builds that go with my coursework.</p>
+      </section>
+      <div class="course-grid">
+        <a class="course-card" href="autojor-crm/">
+          <span class="course-code">Demo project</span>
+          <h2>Autojor Onboarding CRM</h2>
+          <p class="muted small" style="margin:0">Interactive employee-onboarding CRM for a fictional IT company: passwordless login, six video modules with progress tracking, a supervisor dashboard, and simulated Slack/email/push notifications.</p>
+          <div class="meta"><span>Client-side only</span><span>No API keys</span></div>
+        </a>
+      </div>`;
   }
 
   /* ---------- course shell ---------- */

@@ -49,3 +49,17 @@ Written answers accept small typos, and either part of a term written like `Long
 
 - **GitHub Pages**: in the repository's Settings → Pages, deploy from the `main` branch, root folder.
 - **Locally**: run `python3 -m http.server` in this folder and open http://localhost:8000. Opening `index.html` straight from disk won't work, because browsers block loading the course files that way.
+
+## Projects
+
+### Autojor Onboarding CRM (`autojor-crm/`)
+
+A client-side demo of an employee-onboarding CRM for the fictional Autojor IT Company, linked from the home page. Open `autojor-crm/` (live: https://lubbockdesign.github.io/study/autojor-crm/).
+
+- **Passwordless login**: whitelisted company email, then a simulated 6-digit 2FA code shown on screen and as a toast. Default new hire is `james.paquette@Autojoritcompany.com`; `alex.miller@Autojoritcompany.com` signs in as the Supervisor.
+- **New Hire view**: "Training Mode Active" banner, six sequential modules with a video placeholder player (play, 1×/3×/8× demo speed, +25%, skip), watch-progress bars, checklists and acknowledgment checkpoints.
+- **Supervisor view**: roster with progress and amber incomplete steps, whitelist a new hire, toggle Training-Only vs Full System Access, inspect incomplete steps, send reminders.
+- **Integrations & Notifications**: trigger switches per channel (Zoho Mail / Resend email, web push, Slack), a live `#team-onboarding` Slack preview and the request payloads. Everything is simulated; no network calls or API keys.
+- The top-bar role switcher flips between New Hire and Supervisor. State is kept in `localStorage` (key `autojor-crm-v1`); **Reset demo** restores the starting data.
+
+Files: `index.html`, `styles.css`, `data.js` (modules, directory, triggers), `app.js` (state and views).
