@@ -71,6 +71,31 @@
       "term": "outcome",
       "definition": "A result for a stakeholder enabled by one or more outputs.",
       "unit": "ITIL"
+    },
+    {
+      "term": "value stream",
+      "definition": "A series of steps an organization undertakes to create and deliver products and services to consumers. Helps to identify value-adding and non-value-adding activities.",
+      "unit": "ITIL"
+    },
+    {
+      "term": "organizations and people",
+      "definition": "The way an organization is structured and the culture of the business play an important role in the delivery of all services. Ensures the way an organization is structured and managed is well defined and supports its overall strategy. People also need to update their skills and competencies.",
+      "unit": "ITIL"
+    },
+    {
+      "term": "information and technology",
+      "definition": "Includes the information and knowledge necessary for the management of services, as well as the technologies required. Information is created, managed, and used in the course of service provision and consumption. Technologies that support service management include, but are not limited to: workflow management systems, knowledge bases, inventory systems, communication systems, and analytical tools.",
+      "unit": "ITIL"
+    },
+    {
+      "term": "value streams and processes",
+      "definition": "Concerned with how the many parts of the organization work in a unified and coordinated way to enable value creation through products and services. Focuses on: what activities the organization undertakes; how they are organized; and how the organization ensures it enables value creation for all stakeholders efficiently and effectively.",
+      "unit": "ITIL"
+    },
+    {
+      "term": "process",
+      "definition": "A set of interrelated or interacting activities that transform inputs into outputs. A process takes one or more inputs and turns them into outputs. Processes define the arrangement of actions and their dependencies.",
+      "unit": "ITIL"
     }
   ],
   "questions": []
