@@ -196,6 +196,19 @@
       "explanation": "Warranty is the assurance that a product or service will meet agreed requirements. It is based on aspects such as availability, capacity, continuity and security. Utility is fit for purpose; warranty is fit for use.",
       "unit": "ITIL",
       "answerSource": "claude"
+    },
+    {
+      "question": "Which of the following is/are NOT a result of failing to address the four dimensions of service management (organizations and people, information and technology, partners and suppliers, and value streams and processes) in a proper manner?",
+      "choices": [
+        "Undeliverable services.",
+        "Creation of inefficiencies.",
+        "Not meeting quality expectations.",
+        "New quality standards."
+      ],
+      "answer": "New quality standards.",
+      "explanation": "Failing to address the four dimensions can leave services undeliverable, create inefficiencies and fail to meet quality expectations. New quality standards are not a result of that failure.",
+      "unit": "ITIL",
+      "answerSource": "claude"
     }
   ]
 }
