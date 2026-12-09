@@ -288,6 +288,20 @@
       "explanation": "In traditional/waterfall environments, release management and deployment are separate processes. Agile and DevOps combine them into one continuous flow.",
       "unit": "ITIL",
       "answerSource": "claude"
+    },
+    {
+      "question": "Which of the following service value system components help direct an organization, even through any changes to its management structure, work, goals, or other areas?",
+      "choices": [
+        "Service value chain",
+        "Practices",
+        "Governance",
+        "Continual improvement",
+        "Guiding principles"
+      ],
+      "answer": "Guiding principles",
+      "explanation": "Guiding principles are recommendations that guide an organization in all circumstances, regardless of changes to its goals, strategies, type of work, or management structure. Governance also directs an organization, but the question's focus on lasting direction through change points to the guiding principles.",
+      "unit": "ITIL",
+      "answerSource": "claude"
     }
   ]
 }
