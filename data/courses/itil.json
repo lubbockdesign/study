@@ -1882,6 +1882,810 @@
       "answer": "Activities that transform inputs into outputs",
       "explanation": "The value streams and processes dimension focuses on activities, including processes that transform inputs into outputs.",
       "unit": "Dimensions"
+    },
+    {
+      "question": "Identify the missing word(s): Service management is a set of specialized organizational [?] for enabling value for customers in the form of services.",
+      "choices": [
+        "Requirements",
+        "Functions",
+        "Capabilities",
+        "Products"
+      ],
+      "answer": "Capabilities",
+      "explanation": "Service management is a set of specialized organizational capabilities for enabling value to customers.",
+      "unit": "Concepts"
+    },
+    {
+      "question": "Which ITIL concept describes guiding principles?",
+      "choices": [
+        "Service value system",
+        "Four dimensions of service management",
+        "Service value chain",
+        "Practices"
+      ],
+      "answer": "Service value system",
+      "explanation": "The service value system includes guiding principles, governance, the service value chain, practices, and continual improvement.",
+      "unit": "Value chain"
+    },
+    {
+      "question": "Dion Training's automated 9-step voucher process selects a voucher, emails the code, logs the purchase, removes inventory, and alerts staff. Which dimension of service management best represents it?",
+      "choices": [
+        "Organizations and people",
+        "Information and technology",
+        "Value streams and processes",
+        "Partners and suppliers"
+      ],
+      "answer": "Value streams and processes",
+      "explanation": "The focus is the process of activities that create value for the consumer, not the technology used. Choose the dimension most applicable to the scenario.",
+      "unit": "Dimensions"
+    },
+    {
+      "question": "Your company is flattening its management hierarchy. Which dimension of service management is most applicable?",
+      "choices": [
+        "Information and technology",
+        "Organizations and people",
+        "Partners and suppliers",
+        "Value streams and processes"
+      ],
+      "answer": "Organizations and people",
+      "explanation": "The organization and people dimension covers roles, structures, culture, and staffing.",
+      "unit": "Dimensions"
+    },
+    {
+      "question": "What refers to the process of improving and increasing the efficiency of a process or service?",
+      "choices": [
+        "Automation",
+        "Optimization",
+        "Value",
+        "Warranty"
+      ],
+      "answer": "Optimization",
+      "explanation": "Optimization is the process of improving and increasing the efficiency of a process or service.",
+      "unit": "Principles"
+    },
+    {
+      "question": "Which guiding principle requires identifying and managing all stakeholder groups to establish more robust communication across staff?",
+      "choices": [
+        "Keep it simple and practical",
+        "Focus on value",
+        "Collaborate and promote visibility",
+        "Start where you are"
+      ],
+      "answer": "Collaborate and promote visibility",
+      "explanation": "Collaborate and promote visibility relies on communication, which requires identifying and managing all stakeholder groups.",
+      "unit": "Principles"
+    },
+    {
+      "question": "A company uses two-week Agile timeboxes and gives beta testers access to each delivered piece to gather feedback. What guiding principle best describes this?",
+      "choices": [
+        "Progress iteratively with feedback",
+        "Optimize and automate",
+        "Start where you are",
+        "Focus on value"
+      ],
+      "answer": "Progress iteratively with feedback",
+      "explanation": "Organizing work into smaller sections and using feedback to adjust is 'progress iteratively with feedback'.",
+      "unit": "Principles"
+    },
+    {
+      "question": "Which guiding principle states there is likely something in current services, processes, or the organization that can be used for a new or redesigned service?",
+      "choices": [
+        "Start where you are",
+        "Focus on value",
+        "Optimize and automate",
+        "Progress iteratively with feedback"
+      ],
+      "answer": "Start where you are",
+      "explanation": "Start where you are means existing elements can be reused to create the desired outcome.",
+      "unit": "Principles"
+    },
+    {
+      "question": "Which guiding principle is best served by understanding the cost and financial consequences a service consumer might face?",
+      "choices": [
+        "Collaborate and promote visibility",
+        "Think and work holistically",
+        "Focus on value",
+        "Progress iteratively with feedback"
+      ],
+      "answer": "Focus on value",
+      "explanation": "Focus on value includes understanding the consumer's perspective on value, which is affected by cost and financial consequences.",
+      "unit": "Principles"
+    },
+    {
+      "question": "Your team is designing a new service and focuses on value during design. What best describes 'focus on value' in this context?",
+      "choices": [
+        "Mandatory actions",
+        "Guiding principle",
+        "Governance",
+        "Value"
+      ],
+      "answer": "Guiding principle",
+      "explanation": "Focus on value is a guiding principle, which is a recommendation rather than a mandatory action.",
+      "unit": "Principles"
+    },
+    {
+      "question": "Fill in the blank: ______ may simultaneously be removed from a service consumer and imposed on a service provider.",
+      "choices": [
+        "Value",
+        "Outputs",
+        "Outcomes",
+        "Costs"
+      ],
+      "answer": "Costs",
+      "explanation": "Costs can be removed from the consumer by a service and imposed on the consumer as costs of consumption, such as training or network use.",
+      "unit": "Concepts"
+    },
+    {
+      "question": "Your accounting program creates a Profit and Loss report each month. What term best describes that report?",
+      "choices": [
+        "Output",
+        "Value",
+        "Cost",
+        "Outcome"
+      ],
+      "answer": "Output",
+      "explanation": "An output is a tangible or intangible deliverable of an activity. The report is an output, not the program's overall outcome.",
+      "unit": "Concepts"
+    },
+    {
+      "question": "What is the definition of a user?",
+      "choices": [
+        "A person who uses services",
+        "A person who defines the requirements for a service and takes responsibility for the outcomes of service consumption",
+        "A person who authorizes budget for service consumption",
+        "A person who works for an organization other than the service provider"
+      ],
+      "answer": "A person who uses services",
+      "explanation": "A user is a person who uses services.",
+      "unit": "Concepts"
+    },
+    {
+      "question": "What is the definition of a configuration item?",
+      "choices": [
+        "A means of enabling value co-creation by facilitating outcomes that customers want to achieve, without the customer having to manage specific costs and risks",
+        "Any valuable component that can contribute to the delivery of an IT product or service",
+        "A particular set of settings or options on a given piece of equipment",
+        "Any component that needs to be managed in order to deliver an IT service"
+      ],
+      "answer": "Any component that needs to be managed in order to deliver an IT service",
+      "explanation": "A configuration item is any component that needs to be managed in order to deliver an IT service.",
+      "unit": "Key terms"
+    },
+    {
+      "question": "Identify the missing word(s): An incident is a(n) [?] interruption to a service or reduction in the quality of a service.",
+      "choices": [
+        "Planned",
+        "Unplanned",
+        "Scheduled",
+        "Expected"
+      ],
+      "answer": "Unplanned",
+      "explanation": "An incident is an unplanned interruption to a service or reduction in the quality of a service.",
+      "unit": "Key terms"
+    },
+    {
+      "question": "What is the purpose of the 'change enablement' practice?",
+      "choices": [
+        "Supporting the agreed quality of a service by handling all pre-defined, user-initiated service requests in an effective and user-friendly manner",
+        "Making new and changed services and features available for use",
+        "Ensuring that risks are properly assessed, authorizing changes to proceed and managing a change schedule in order to maximize the number of successful IT changes",
+        "Aligning an organization's practices and services with changing business needs through the ongoing identification and improvement of all elements involved in the effective management of products and services"
+      ],
+      "answer": "Ensuring that risks are properly assessed, authorizing changes to proceed and managing a change schedule in order to maximize the number of successful IT changes",
+      "explanation": "Change enablement assesses risk, authorizes changes, and manages the change schedule to maximize successful IT changes.",
+      "unit": "Practices"
+    },
+    {
+      "question": "What is the purpose of the 'deployment management' practice?",
+      "choices": [
+        "Ensuring that risks are properly assessed, authorizing changes to proceed and managing a change schedule in order to maximize the number of successful IT changes",
+        "Making new and changed services and features available for use",
+        "Moving new or changed hardware, software, documentation, processes, or any other service component to live environments",
+        "Supporting the agreed quality of a service by handling all pre-defined, user-initiated service requests in an effective and user-friendly manner"
+      ],
+      "answer": "Moving new or changed hardware, software, documentation, processes, or any other service component to live environments",
+      "explanation": "Deployment management moves new or changed service components to live environments.",
+      "unit": "Practices"
+    },
+    {
+      "question": "What is the purpose of the 'service level management' practice?",
+      "choices": [
+        "Establishing and nurturing links between an organization and its stakeholders at strategic and tactical levels",
+        "Supporting the agreed quality of a service by handling all pre-defined, user-initiated service requests in an effective and user-friendly manner",
+        "Ensuring that an organization's suppliers and their performance levels are managed appropriately",
+        "Setting clear business-based targets for service performance so that the delivery of a service can be properly assessed, monitored, and managed against these targets"
+      ],
+      "answer": "Setting clear business-based targets for service performance so that the delivery of a service can be properly assessed, monitored, and managed against these targets",
+      "explanation": "Service level management sets business-based targets so service delivery can be assessed, monitored, and managed.",
+      "unit": "Practices"
+    },
+    {
+      "question": "What is defined as the practice of planning and managing the full lifecycle of all IT assets?",
+      "choices": [
+        "Change enablement",
+        "IT asset management",
+        "Release management",
+        "Deployment management"
+      ],
+      "answer": "IT asset management",
+      "explanation": "IT asset management plans and manages the full lifecycle of all IT assets.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Dion Training hired three staff and the IT department created their accounts and allocated storage. What term best describes these activities?",
+      "choices": [
+        "Service consumption",
+        "Service provision",
+        "Service offering",
+        "Warranty of a service"
+      ],
+      "answer": "Service provision",
+      "explanation": "Service provision covers the activities an organization performs to provide services, such as configuring resources and giving users access.",
+      "unit": "Concepts"
+    },
+    {
+      "question": "Which type of document should be written in easy-to-understand language to outline expectations and requirements for both the service provider and the customer?",
+      "choices": [
+        "Business Partnership Agreement",
+        "Service Level Agreement",
+        "Interconnection Service Agreement",
+        "Memorandum of Understanding"
+      ],
+      "answer": "Service Level Agreement",
+      "explanation": "A service level agreement is a documented agreement between provider and customer that identifies required services and expected service levels.",
+      "unit": "Practices"
+    },
+    {
+      "question": "How should measures and metrics be used to measure service level management levels?",
+      "choices": [
+        "To measure the performance of a component in the system",
+        "To measure the performance of the entire system",
+        "To measure the availability of a network",
+        "To provide a representation of the actual customer's experience"
+      ],
+      "answer": "To provide a representation of the actual customer's experience",
+      "explanation": "Service level management uses metrics that reflect the customer's actual experience and satisfaction with the whole service.",
+      "unit": "Practices"
+    },
+    {
+      "question": "How does 'service level management' contribute to the 'design and transition' value chain activity?",
+      "choices": [
+        "Collects feedback during interactions and communicates service performance objectives to the operations and support teams",
+        "Provides feedback from interactions with customers into new or changed services",
+        "Provides information about the actual service performance and trends",
+        "Provides objectives for component and service performance for products and services"
+      ],
+      "answer": "Provides feedback from interactions with customers into new or changed services",
+      "explanation": "The design and transition activity uses customer interaction feedback to shape new or changed services.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Your company uses work-from-home analysts who answer a central toll-free number, routed to whichever analyst is next available regardless of location. What service desk structure is this?",
+      "choices": [
+        "Virtual",
+        "Centralized",
+        "Follow-the-sun",
+        "Local"
+      ],
+      "answer": "Virtual",
+      "explanation": "A virtual service desk lets agents work from geographically dispersed locations, often from home.",
+      "unit": "Practices"
+    },
+    {
+      "question": "How does 'service request management' contribute to the 'obtain/build' value chain activity?",
+      "choices": [
+        "It analyzes data to identify opportunities to provide new service request options",
+        "It collects user-specific requirements, sets expectations, and provides status updates",
+        "By initiating standard changes to fulfill service requests",
+        "It acquires pre-approved service components to help fulfill service requests"
+      ],
+      "answer": "It acquires pre-approved service components to help fulfill service requests",
+      "explanation": "Obtain/build may require acquiring pre-approved service components to fulfill requests.",
+      "unit": "Practices"
+    },
+    {
+      "question": "In incident management, which value chain activity uses incident records as an input to improvement based on frequency and severity?",
+      "choices": [
+        "Engage",
+        "Improve",
+        "Design and transition",
+        "Deliver and support"
+      ],
+      "answer": "Improve",
+      "explanation": "The improve activity uses incident records, based on frequency and severity, as an input to improvement activities.",
+      "unit": "Value chain"
+    },
+    {
+      "question": "During incident management, what is it called when an incident is passed on to the next higher level of technician?",
+      "choices": [
+        "Promotion",
+        "Escalation",
+        "Postponement",
+        "Reduction"
+      ],
+      "answer": "Escalation",
+      "explanation": "Escalation occurs when an incident needs a higher level of analysis and support.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Which practice would include a formalized process for logging unplanned interruptions to a service?",
+      "choices": [
+        "Incident management",
+        "Change management",
+        "Problem management",
+        "Service level management"
+      ],
+      "answer": "Incident management",
+      "explanation": "Incident management includes a formalized process for logging incidents.",
+      "unit": "Practices"
+    },
+    {
+      "question": "What is usually NOT included as part of 'incident management'?",
+      "choices": [
+        "Ensure expected performance levels are maintained",
+        "Observation of all services and service components to identify any change in state",
+        "Detailed procedures for the diagnosis of incidents",
+        "Use of specialized knowledge for complicated incidents"
+      ],
+      "answer": "Detailed procedures for the diagnosis of incidents",
+      "explanation": "Incident management usually does not include detailed procedures for diagnosing, investigating, and resolving incidents.",
+      "unit": "Practices"
+    },
+    {
+      "question": "A service desk analyst receives a change request to create a new user account, which the organization does many times daily. What type of change is this?",
+      "choices": [
+        "Standard",
+        "Normal",
+        "Emergency",
+        "Routine"
+      ],
+      "answer": "Standard",
+      "explanation": "Creating accounts is a routine, low-risk, pre-authorized, well-documented activity, so it is a standard change.",
+      "unit": "Change"
+    },
+    {
+      "question": "What is the step after 'where do we want to be' in the continual improvement model?",
+      "choices": [
+        "What is the vision",
+        "How do we get there",
+        "Did we get there",
+        "Where do we want to be"
+      ],
+      "answer": "How do we get there",
+      "explanation": "After 'where do we want to be', the next step is 'how do we get there'.",
+      "unit": "Continual improvement"
+    },
+    {
+      "question": "During which step of the continual improvement model would you verify whether you have reached the desired outcome?",
+      "choices": [
+        "What is the vision",
+        "Where do we want to be",
+        "Did we get there",
+        "Where are we now"
+      ],
+      "answer": "Did we get there",
+      "explanation": "The 'did we get there' step compares the new state to the original baseline to see if the goal was reached.",
+      "unit": "Continual improvement"
+    },
+    {
+      "question": "Which value chain activity ensures products and services continually meet stakeholder expectations for quality, costs, and time to market?",
+      "choices": [
+        "Deliver and support",
+        "Obtain/build",
+        "Design and transition",
+        "Plan"
+      ],
+      "answer": "Design and transition",
+      "explanation": "Design and transition ensures products and services keep meeting stakeholder expectations for quality, cost, and time to market.",
+      "unit": "Value chain"
+    },
+    {
+      "question": "Each time users log on to the domain, they get an authentication server error, affecting many users across the network. How would you categorize this?",
+      "choices": [
+        "Incident",
+        "Workaround",
+        "Problem",
+        "Event"
+      ],
+      "answer": "Problem",
+      "explanation": "A problem is a cause, or potential cause, of one or more incidents. A common failing server points to a problem.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Which value chain activity ensures that service components are available when and where they are needed and meet agreed specifications?",
+      "choices": [
+        "Improve",
+        "Deliver and support",
+        "Obtain/build",
+        "Design and transition"
+      ],
+      "answer": "Obtain/build",
+      "explanation": "Obtain/build ensures service components are available when and where needed and meet agreed specifications.",
+      "unit": "Value chain"
+    },
+    {
+      "question": "The IT Director sets a goal to cut data center power cost from $1.2 million to under $1 million, after the CEO set the vision. In which continual improvement step is the goal created?",
+      "choices": [
+        "What is the vision",
+        "How do we get there",
+        "Where do we want to be",
+        "Where are we now"
+      ],
+      "answer": "Where do we want to be",
+      "explanation": "This step defines the goal based on the vision and puts it in measurable terms such as KPIs.",
+      "unit": "Continual improvement"
+    },
+    {
+      "question": "Your team is migrating physical servers to virtualized systems and removing the physical servers. Which continual improvement step is this?",
+      "choices": [
+        "Take action",
+        "Where are we now",
+        "How do we get there",
+        "Where do we want to be"
+      ],
+      "answer": "Take action",
+      "explanation": "The take action step performs the actual work to reach the goals.",
+      "unit": "Continual improvement"
+    },
+    {
+      "question": "The information security team must add an IP block to a firewall during a denial of service attack, which normally needs change approval. What type of change should be initiated?",
+      "choices": [
+        "Standard",
+        "Normal",
+        "Emergency",
+        "Critical"
+      ],
+      "answer": "Emergency",
+      "explanation": "An emergency change resolves an incident or security issue as soon as possible.",
+      "unit": "Change"
+    },
+    {
+      "question": "What is a standard change?",
+      "choices": [
+        "A change that is assessed, authorized, and scheduled as part of 'continual improvement'",
+        "A change that is routine in nature, is fully documented, and the risks are well understood",
+        "A change that needs to be assessed, authorized, and scheduled by a change authority",
+        "A change that doesn't need risk assessment because it is required to resolve an incident"
+      ],
+      "answer": "A change that is routine in nature, is fully documented, and the risks are well understood",
+      "explanation": "Standard changes are low-risk, pre-authorized, well-understood, and fully documented.",
+      "unit": "Change"
+    },
+    {
+      "question": "You are configuring a new email server and need permission to install it on the corporate network. Which type of change should you initiate?",
+      "choices": [
+        "Standard",
+        "Normal",
+        "Emergency",
+        "Routine"
+      ],
+      "answer": "Normal",
+      "explanation": "A normal change is scheduled, assessed, and authorized through a standard process. Routine is not a change type in ITIL 4.",
+      "unit": "Change"
+    },
+    {
+      "question": "What should NOT be included in incident management?",
+      "choices": [
+        "A formal process for logging and managing incidents",
+        "Detailed procedures on how to diagnose, investigate, and resolve incidents",
+        "Techniques for making investigation and diagnosis more efficient",
+        "Scripts for the collection of information during initial contact with a user"
+      ],
+      "answer": "Detailed procedures on how to diagnose, investigate, and resolve incidents",
+      "explanation": "Procedures should focus on initial triage and simple incidents. Complex incidents need expert diagnosis.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Which practice seeks to minimize the negative impact of unplanned outages by restoring normal service operation as quickly as possible?",
+      "choices": [
+        "Problem management",
+        "Service level management",
+        "Change management",
+        "Incident management"
+      ],
+      "answer": "Incident management",
+      "explanation": "Incident management minimizes the negative impact of incidents by restoring normal service as quickly as possible.",
+      "unit": "Practices"
+    },
+    {
+      "question": "What is the end result of the service value system?",
+      "choices": [
+        "Activities",
+        "Value",
+        "Practices",
+        "Demand"
+      ],
+      "answer": "Value",
+      "explanation": "The service value system describes how components and activities work together to enable value creation.",
+      "unit": "Value chain"
+    },
+    {
+      "question": "Your printer is out of toner, and a co-worker shakes the cartridge so it prints a few more sheets. How would you classify this?",
+      "choices": [
+        "Incident",
+        "Workaround",
+        "Problem",
+        "Event"
+      ],
+      "answer": "Workaround",
+      "explanation": "A workaround reduces the impact of an incident when a full resolution is not yet available.",
+      "unit": "Practices"
+    },
+    {
+      "question": "A company has three service desks in England, the United States, and India, each open 8 am to 5 pm local time. Calls route to whichever desk is open. What model is this?",
+      "choices": [
+        "Virtual",
+        "Centralized",
+        "Follow-the-sun",
+        "Local"
+      ],
+      "answer": "Follow-the-sun",
+      "explanation": "Follow-the-sun uses geographically dispersed desks so that a desk is open during the caller's day.",
+      "unit": "Practices"
+    },
+    {
+      "question": "How does 'service level management' contribute to the 'obtain/build' value chain activity?",
+      "choices": [
+        "Provides objectives for component and service performance for products and services",
+        "Collects feedback during interactions and communicates service performance objectives to the operations and support teams",
+        "Provides feedback from interactions with customers into new or changed services",
+        "Provides information about the actual service performance and trends"
+      ],
+      "answer": "Provides objectives for component and service performance for products and services",
+      "explanation": "The obtain/build activity uses performance objectives for components and services.",
+      "unit": "Practices"
+    },
+    {
+      "question": "What is an example of an action a service request management employee would undertake as part of the 'engage' activity?",
+      "choices": [
+        "Provide trend, quality, and feedback information about requests",
+        "Initiate and fulfill standard changes",
+        "Communicate with consumers to understand their requirements",
+        "Fulfill the consumer's service requests through acquisition of service components"
+      ],
+      "answer": "Communicate with consumers to understand their requirements",
+      "explanation": "Engage includes regular communication to understand requirements, set expectations, and provide status updates.",
+      "unit": "Practices"
+    },
+    {
+      "question": "How should an organization adopt 'continual improvement' methods?",
+      "choices": [
+        "Use a new method for each improvement that the organization handles",
+        "Select a few key methods to suit the types of improvement that the organization handles",
+        "Build the capability to use as many improvement methods as possible",
+        "Select a single method for all improvements that the organization handles"
+      ],
+      "answer": "Select a few key methods to suit the types of improvement that the organization handles",
+      "explanation": "Too many methods should not be used. Select a few that suit the organization's typical improvements.",
+      "unit": "Continual improvement"
+    },
+    {
+      "question": "What term best describes a service that is 'fit for purpose'?",
+      "choices": [
+        "Warranty",
+        "Output",
+        "Utility",
+        "Outcomes"
+      ],
+      "answer": "Utility",
+      "explanation": "Utility is the functionality offered by a product or service to meet a particular need, referred to as 'fit for purpose'.",
+      "unit": "Concepts"
+    },
+    {
+      "question": "Identify the missing word(s): A user is a person who uses [?].",
+      "choices": [
+        "Products",
+        "Services",
+        "Functionality",
+        "Outputs"
+      ],
+      "answer": "Services",
+      "explanation": "A user is a person who uses services.",
+      "unit": "Concepts"
+    },
+    {
+      "question": "What is the definition of a change?",
+      "choices": [
+        "The addition, modification, or removal of anything that could have a direct or indirect effect on services",
+        "An unplanned interruption to a service or reduction in the quality of a service",
+        "A cause, or potential cause, of one or more incidents",
+        "An issue that has been analyzed but has not been resolved"
+      ],
+      "answer": "The addition, modification, or removal of anything that could have a direct or indirect effect on services",
+      "explanation": "A change is the addition, modification, or removal of anything that could have a direct or indirect effect on services.",
+      "unit": "Key terms"
+    },
+    {
+      "question": "What is defined as a cause, or potential cause, of one or more incidents?",
+      "choices": [
+        "Changes",
+        "Known errors",
+        "Problem",
+        "Events"
+      ],
+      "answer": "Problem",
+      "explanation": "A problem is a cause, or potential cause, of one or more incidents.",
+      "unit": "Key terms"
+    },
+    {
+      "question": "What is the purpose of the 'IT asset management' practice?",
+      "choices": [
+        "Ensuring that services achieve agreed and expected performance levels, satisfying current and future demand in a cost-effective way",
+        "Planning and managing the full lifecycle of all IT assets",
+        "Ensuring that services deliver agreed levels of availability or that change can be assessed",
+        "Supporting the agreed quality of a service by handling all pre-defined, user-initiated service requests in an effective and user-friendly manner"
+      ],
+      "answer": "Planning and managing the full lifecycle of all IT assets",
+      "explanation": "IT asset management plans and manages the full lifecycle of all IT assets.",
+      "unit": "Practices"
+    },
+    {
+      "question": "What is the purpose of the 'continual improvement' practice?",
+      "choices": [
+        "Supporting the agreed quality of a service by handling all pre-defined, user-initiated service requests in an effective and user-friendly manner",
+        "Minimizing the negative impact of incidents by restoring normal service operation as quickly as possible",
+        "Aligning an organization's practices and services with changing business needs through the ongoing identification and improvement of all elements involved in the effective management of products and services",
+        "Ensuring that risks are properly assessed, authorizing changes to proceed and managing a change schedule in order to maximize the number of successful IT changes"
+      ],
+      "answer": "Aligning an organization's practices and services with changing business needs through the ongoing identification and improvement of all elements involved in the effective management of products and services",
+      "explanation": "Continual improvement aligns practices and services with changing business needs through ongoing identification and improvement.",
+      "unit": "Practices"
+    },
+    {
+      "question": "What is defined as the practice of ensuring that an organization's suppliers and their performance levels are managed appropriately to support the provision of seamless quality products and services?",
+      "choices": [
+        "Supplier management",
+        "Service level management",
+        "Capacity and performance management",
+        "Monitoring and event management"
+      ],
+      "answer": "Supplier management",
+      "explanation": "Supplier management ensures suppliers and their performance are managed appropriately to support seamless, quality products and services.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Identify the missing word: ______ management is the practice of reducing the likelihood and impact of incidents by identifying actual and potential causes of incidents, and managing workarounds and known errors.",
+      "choices": [
+        "Availability",
+        "Event",
+        "Incident",
+        "Problem"
+      ],
+      "answer": "Problem",
+      "explanation": "Problem management reduces the likelihood and impact of incidents by identifying their causes and managing workarounds and known errors.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Dion Training outsources a mobile app and pays a royalty per student who logs in, limiting access by membership level to control costs. Which term best describes Dion Training's activities?",
+      "choices": [
+        "Service offering",
+        "Service relationship management",
+        "Service provision",
+        "Service consumption"
+      ],
+      "answer": "Service consumption",
+      "explanation": "Service consumption covers the activities an organization performs to consume services, including managing the resources needed to use them.",
+      "unit": "Concepts"
+    },
+    {
+      "question": "What is the definition of service management?",
+      "choices": [
+        "A set of specialized organizational capabilities for enabling value to customers",
+        "The means by which an organization is directed and controlled",
+        "A method for visualizing work, identifying potential blockages and resource conflicts, and managing work in progress",
+        "A means of enabling value co-creation by facilitating outcomes that customers want to achieve, without the customer having to manage specific costs and risks"
+      ],
+      "answer": "A set of specialized organizational capabilities for enabling value to customers",
+      "explanation": "Service management is a set of specialized organizational capabilities for enabling value to customers in the form of services.",
+      "unit": "Concepts"
+    },
+    {
+      "question": "Fill in the blank: A(n) ______ is a result for a stakeholder enabled by one or more outputs.",
+      "choices": [
+        "Utility",
+        "Warranty",
+        "Value",
+        "Outcome"
+      ],
+      "answer": "Outcome",
+      "explanation": "An outcome is a result for a stakeholder enabled by one or more outputs.",
+      "unit": "Concepts"
+    },
+    {
+      "question": "Fill in the blank: A guiding principle is defined as a(n) ______ that can guide an organization in all circumstances and will guide organizations when adopting service management.",
+      "choices": [
+        "Mandatory actions",
+        "Prescriptive requirements",
+        "Governance",
+        "Recommendations"
+      ],
+      "answer": "Recommendations",
+      "explanation": "A guiding principle is a recommendation, not a mandatory or prescriptive requirement.",
+      "unit": "Principles"
+    },
+    {
+      "question": "Fill in the blank: According to the guiding principles, 'Everything that the organization does needs to map, directly or indirectly, to ______ for the stakeholders.'",
+      "choices": [
+        "Value",
+        "Outcomes",
+        "Outputs",
+        "Utility"
+      ],
+      "answer": "Value",
+      "explanation": "This is the 'focus on value' principle.",
+      "unit": "Principles"
+    },
+    {
+      "question": "Which guiding principle says the current state should be investigated and observed directly before you create a brand new service or process?",
+      "choices": [
+        "Optimize and automate",
+        "Progress iteratively with feedback",
+        "Start where you are",
+        "Focus on value"
+      ],
+      "answer": "Start where you are",
+      "explanation": "Start where you are says to fully understand the current state first, since something there can often be reused.",
+      "unit": "Principles"
+    },
+    {
+      "question": "Which guiding principle recognizes the complexity of a system and seeks to understand the relationships between the components that make up a service?",
+      "choices": [
+        "Keep it simple and practical",
+        "Think and work holistically",
+        "Optimize and automate",
+        "Collaborate and promote visibility"
+      ],
+      "answer": "Think and work holistically",
+      "explanation": "Think and work holistically recognizes system complexity and the relationships among service components.",
+      "unit": "Principles"
+    },
+    {
+      "question": "Which guiding principle is focused on using the minimum number of steps to accomplish an objective?",
+      "choices": [
+        "Keep it simple and practical",
+        "Progress iteratively with feedback",
+        "Optimize and automate",
+        "Collaborate and promote visibility"
+      ],
+      "answer": "Keep it simple and practical",
+      "explanation": "Use the least number of steps necessary, and eliminate steps that create no value.",
+      "unit": "Principles"
+    },
+    {
+      "question": "A company must automate a paper-based travel funding process with six signatures. Based on 'optimize and automate', how should it approach automation?",
+      "choices": [
+        "Identify all of the steps in the process and create an automated workflow that will route the form electronically to the authorized signatories",
+        "Identify all of the steps in the process and eliminate any unnecessary steps in the process",
+        "Identify all the steps in the process, eliminate any unnecessary steps, and then automate the remaining steps in the process",
+        "Create a new process first and then automate it"
+      ],
+      "answer": "Identify all the steps in the process, eliminate any unnecessary steps, and then automate the remaining steps in the process",
+      "explanation": "First identify the steps, then simplify and optimize the process, and finally automate it.",
+      "unit": "Principles"
+    },
+    {
+      "question": "Which dimension of service management should be considered when deciding whether moving a web server to the cloud is a good decision for compliance and security?",
+      "choices": [
+        "Organizations and people",
+        "Value streams and processes",
+        "Information and technology",
+        "Partners and suppliers"
+      ],
+      "answer": "Information and technology",
+      "explanation": "Security and compliance considerations fall under the information and technology dimension.",
+      "unit": "Dimensions"
+    },
+    {
+      "question": "Dion Training Solutions is an Authorized Training Organization for Axelos. Which dimension focuses on the relationship between Dion Training and Axelos?",
+      "choices": [
+        "Organizations and people",
+        "Information and technology",
+        "Partners and suppliers",
+        "Value streams and processes"
+      ],
+      "answer": "Partners and suppliers",
+      "explanation": "The partners and suppliers dimension covers relationships with other organizations, including contracts and agreements.",
+      "unit": "Dimensions"
     }
   ]
 }
