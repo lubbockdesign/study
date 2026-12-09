@@ -328,6 +328,19 @@
       "explanation": "Organizational change management and knowledge management practices are used together to embed changes in the organization, so improvements and changed behaviors are not at risk of reverting.",
       "unit": "ITIL",
       "answerSource": "claude"
+    },
+    {
+      "question": "Identify the missing word(s) from the following sentence: ______ is/are a repeatable method to the management of a particular type of change.",
+      "choices": [
+        "Due diligence",
+        "Change schedule",
+        "Normal change",
+        "Change models"
+      ],
+      "answer": "Change models",
+      "explanation": "A change model is a repeatable method for managing a particular type of change. A normal change is a type of change, not a method for managing one.",
+      "unit": "ITIL",
+      "answerSource": "claude"
     }
   ]
 }
