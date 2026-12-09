@@ -143,5 +143,18 @@
       "unit": "ITIL"
     }
   ],
-  "questions": []
+  "questions": [
+    {
+      "question": "Which statement is FALSE about the role of measurement in the Start where you are guiding principle?",
+      "choices": [
+        "The act of reporting can sometimes affect the results.",
+        "It should support, but not replace, what is observed.",
+        "Direct observation should never be the preferred option.",
+        "Over-reliance on data analytics and reporting can create biases and risks in decision-making."
+      ],
+      "answer": "Direct observation should never be the preferred option.",
+      "explanation": "Direct observation gives the most accurate picture of processes and services as they really are. The other three statements are true: reporting can change behavior (the observer effect), measurement should support what you observe rather than replace it, and reports can hide underlying issues.",
+      "unit": "ITIL"
+    }
+  ]
 }
