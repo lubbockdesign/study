@@ -275,6 +275,19 @@
       "explanation": "A standard change is low risk, pre-authorized, and fully documented. A normal change must be assessed and authorized before it goes ahead.",
       "unit": "ITIL",
       "answerSource": "claude"
+    },
+    {
+      "question": "Which statement is true of traditional/waterfall/predictive environments but NOT true of Agile/DevOps environments?",
+      "choices": [
+        "Release management and deployment are two separate processes.",
+        "There is no release plan.",
+        "There is no review process.",
+        "Release management and deployment are a single process."
+      ],
+      "answer": "Release management and deployment are two separate processes.",
+      "explanation": "In traditional/waterfall environments, release management and deployment are separate processes. Agile and DevOps combine them into one continuous flow.",
+      "unit": "ITIL",
+      "answerSource": "claude"
     }
   ]
 }
