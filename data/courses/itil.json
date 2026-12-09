@@ -209,6 +209,19 @@
       "explanation": "Failing to address the four dimensions can leave services undeliverable, create inefficiencies and fail to meet quality expectations. New quality standards are not a result of that failure.",
       "unit": "ITIL",
       "answerSource": "claude"
+    },
+    {
+      "question": "Which statement is true regarding the relationship between Problem management activities and Incident management activities?",
+      "choices": [
+        "They only complement each other.",
+        "They can both complement or conflict with each other.",
+        "They only conflict with each other.",
+        "There is no relationship between both activities."
+      ],
+      "answer": "They can both complement or conflict with each other.",
+      "explanation": "Problem and incident management can complement each other, since problem management finds root causes that help resolve incidents. They can also conflict, for example when a quick workaround for an incident delays a permanent fix.",
+      "unit": "ITIL",
+      "answerSource": "claude"
     }
   ]
 }
