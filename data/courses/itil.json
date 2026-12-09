@@ -2686,6 +2686,630 @@
       "answer": "Partners and suppliers",
       "explanation": "The partners and suppliers dimension covers relationships with other organizations, including contracts and agreements.",
       "unit": "Dimensions"
+    },
+    {
+      "question": "A standard change has been initiated to create an email account for a new user. Who should authorize this change?",
+      "choices": [
+        "The user's manager should authorize the change",
+        "The change authority must authorize all changes",
+        "The user can authorize it themself",
+        "Standard changes are already pre-authorized"
+      ],
+      "answer": "Standard changes are already pre-authorized",
+      "explanation": "Standard changes are low-risk, pre-authorized changes that are well-understood and fully documented. A full risk assessment is done when the standard change procedure is created or modified, not each time it is implemented.",
+      "unit": "Change"
+    },
+    {
+      "question": "Your company has recently decided to install a Microsoft SharePoint server to serve as the organization's knowledge base. Which dimension of service management would this decision best be considered?",
+      "choices": [
+        "Information and technology",
+        "Organizations and people",
+        "Partners and suppliers",
+        "Value streams and processes"
+      ],
+      "answer": "Information and technology",
+      "explanation": "The 'information and technology' dimension focuses on the information and knowledge necessary for the management of services, as well as the technologies required.",
+      "unit": "Dimensions"
+    },
+    {
+      "question": "Fill in the blank. The purpose of the [?] is to ensure that the organization continually co-creates value with all stakeholders through the use and management of products and services.",
+      "choices": [
+        "Activities",
+        "Practices",
+        "Service value system",
+        "Service value chain"
+      ],
+      "answer": "Service value system",
+      "explanation": "The service value system ensures the organization continually co-creates value with all stakeholders. It takes opportunity and demand as input and enables value creation through the guiding principles, governance, service value chain, practices, and continual improvement.",
+      "unit": "Concepts"
+    },
+    {
+      "question": "Which statement about the value chain activities is CORRECT?",
+      "choices": [
+        "Practices are considered a value chain activity",
+        "Continual improvement is considered a value chain activity",
+        "Service value chain activities receive and provide triggers for further actions to be taken",
+        "Activities within a service value chain operate independently from each other"
+      ],
+      "answer": "Service value chain activities receive and provide triggers for further actions to be taken",
+      "explanation": "Service value chain activities are connected and interact with one another, each receiving and providing triggers for further actions.",
+      "unit": "Value chain"
+    },
+    {
+      "question": "Which value chain activity would best be used to categorize the actions of the service desk when they are responding to a consumer's request for assistance?",
+      "choices": [
+        "Obtain/build",
+        "Improve",
+        "Design and transition",
+        "Deliver and support"
+      ],
+      "answer": "Deliver and support",
+      "explanation": "The 'deliver and support' activity ensures services are delivered and supported according to agreed specifications and stakeholder expectations.",
+      "unit": "Value chain"
+    },
+    {
+      "question": "Which step of the continual improvement model is focused on outlining the steps that will be undertaken by the organization in order to achieve its goals and move the organization closer to achieving its vision?",
+      "choices": [
+        "Where do we want to be",
+        "Take action",
+        "Where are we now",
+        "How do we get there"
+      ],
+      "answer": "How do we get there",
+      "explanation": "The 'how do we get there' step outlines the plan of action to accomplish the goals set in the 'where do we want to be' step.",
+      "unit": "Continual improvement"
+    },
+    {
+      "question": "What is the step after 'how do we keep the momentum going' in the continual improvement model?",
+      "choices": [
+        "Did we get there",
+        "How do we get there",
+        "What is the vision",
+        "Where are we now"
+      ],
+      "answer": "What is the vision",
+      "explanation": "Once you reach 'how do we keep the momentum going', you restart the process with 'what is the vision'.",
+      "unit": "Continual improvement"
+    },
+    {
+      "question": "Which type of change needs to be assessed, authorized, and scheduled by a change authority prior to implementing it?",
+      "choices": [
+        "Standard",
+        "Normal",
+        "Emergency",
+        "All three of these"
+      ],
+      "answer": "Normal",
+      "explanation": "Normal changes must be assessed, authorized, and scheduled prior to implementation. Standard changes are pre-authorized; emergency changes are rarely scheduled.",
+      "unit": "Change"
+    },
+    {
+      "question": "Which statement about a change authority is CORRECT?",
+      "choices": [
+        "A single change authority should be assigned to authorize all types of change and change models",
+        "Normal changes are pre-authorized and do not need a change authority",
+        "A change authority should be assigned for each type of change and change model",
+        "Emergency changes can be implemented without authorization from a change authority"
+      ],
+      "answer": "A change authority should be assigned for each type of change and change model",
+      "explanation": "A change authority should be assigned for each type of change and change model, so change enablement is efficient and effective.",
+      "unit": "Change"
+    },
+    {
+      "question": "Identify the missing word(s) in the following sentence. Warranty is the assurance that a product or service will meet [?] requirements.",
+      "choices": [
+        "The contracted",
+        "Established",
+        "Inexpensive",
+        "Agreed"
+      ],
+      "answer": "Agreed",
+      "explanation": "The definition of warranty is the assurance that a product or service will meet agreed requirements.",
+      "unit": "Key terms"
+    },
+    {
+      "question": "What is the best description of an emergency change?",
+      "choices": [
+        "A change that doesn't need risk assessment because the procedure has been pre-authorized",
+        "A change that needs to be assessed, authorized, and scheduled by a change authority",
+        "A change that must be implemented as soon as possible because it is required to resolve an incident or security issue",
+        "A change that is assessed, authorized, and scheduled as part of 'continual improvement'"
+      ],
+      "answer": "A change that must be implemented as soon as possible because it is required to resolve an incident or security issue",
+      "explanation": "An emergency change must be implemented as soon as possible to resolve an incident or security issue.",
+      "unit": "Change"
+    },
+    {
+      "question": "Which practice would include a formalized process for logging unplanned reduction in the quality of a service?",
+      "choices": [
+        "Change management",
+        "Incident management",
+        "Problem management",
+        "Service level management"
+      ],
+      "answer": "Incident management",
+      "explanation": "Incident management should include a formalized process for logging incidents. Incidents are unplanned interruptions or reductions in service quality.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Who can report an incident?",
+      "choices": [
+        "Service desk analyst",
+        "End user",
+        "System administrator",
+        "Anyone"
+      ],
+      "answer": "Anyone",
+      "explanation": "Anyone can report an incident, including end users, service desk analysts, system administrators, or anyone else who identifies the interruption.",
+      "unit": "Key terms"
+    },
+    {
+      "question": "You are working as a part of the problem management team and discovered that multiple incidents are linked together due to a problem with the current version of the web browser installed on the workstations across the network. You have identified that this could be solved by upgrading the web browser to the newest available version. Your team has requested that all of the workstations in the organization receive an updated web browser through the change management activity to solve this problem. Which value chain activity will be responsible for upgrading all the workstations?",
+      "choices": [
+        "Plan",
+        "Improve",
+        "Engage",
+        "Obtain/build"
+      ],
+      "answer": "Obtain/build",
+      "explanation": "Obtain/build manages the solution once problem management identifies it, including release and deployment of the updated browser after change management approves it.",
+      "unit": "Value chain"
+    },
+    {
+      "question": "Your printer is currently out of toner and will not print. You ask your co-worker for help, but he says the toner has already been ordered but it won't arrive for a few days. What would you classify this as?",
+      "choices": [
+        "Incident",
+        "Known error",
+        "Problem",
+        "Event"
+      ],
+      "answer": "Known error",
+      "explanation": "A known error is a problem that has been analyzed but has not been resolved. The cause is known (out of toner) and the fix is pending.",
+      "unit": "Key terms"
+    },
+    {
+      "question": "Fill in the blank. Service requests and their fulfillment should be standardized and [?] to the greatest degree possible.",
+      "choices": [
+        "Increased",
+        "Reduced",
+        "Eliminated",
+        "Automated"
+      ],
+      "answer": "Automated",
+      "explanation": "Service requests and their fulfillment should be standardized and automated to the greatest degree possible, reducing consumer wait time.",
+      "unit": "Practices"
+    },
+    {
+      "question": "How does 'service request management' contribute to the 'deliver and support' value chain activity?",
+      "choices": [
+        "It ensures that users continue to be productive when they need assistance from the service provider",
+        "It collects user-specific requirements, sets expectations, and provides status updates",
+        "It analyzes data to identify opportunities to provide new service request options",
+        "By acquiring pre-approved service components"
+      ],
+      "answer": "It ensures that users continue to be productive when they need assistance from the service provider",
+      "explanation": "Deliver and support ensures that users continue to be productive when they need assistance from the service provider.",
+      "unit": "Practices"
+    },
+    {
+      "question": "How does 'service level management' contribute to the 'deliver and support' value chain activity?",
+      "choices": [
+        "Provides objectives for component and service performance for products and services",
+        "Collects feedback during interactions and communicates service performance objectives to the operations and support teams",
+        "Provides information about the actual service performance and trends",
+        "Provides feedback from interactions with customers into new or changed services"
+      ],
+      "answer": "Collects feedback during interactions and communicates service performance objectives to the operations and support teams",
+      "explanation": "In deliver and support, service level management collects feedback during interactions and communicates performance objectives to the operations and support teams.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Which guiding principle should you use to maximize the value of the work carried out by the human and technical resources within an organization?",
+      "choices": [
+        "Think and work holistically",
+        "Progress iteratively with feedback",
+        "Focus on value",
+        "Optimize and automate"
+      ],
+      "answer": "Optimize and automate",
+      "explanation": "The guiding principle 'optimize and automate' maximizes the value of work done by human and technical resources.",
+      "unit": "Principles"
+    },
+    {
+      "question": "What is the definition of a sponsor?",
+      "choices": [
+        "A person who uses services",
+        "A person who authorizes budget for service consumption",
+        "A person who works for an organization other than the service provider",
+        "A person who defines the requirements for a service and takes responsibility for the outcomes of service consumption"
+      ],
+      "answer": "A person who authorizes budget for service consumption",
+      "explanation": "A sponsor is a person who authorizes budget for service consumption.",
+      "unit": "Concepts"
+    },
+    {
+      "question": "What is the definition of an incident?",
+      "choices": [
+        "The addition, modification, or removal of anything that could have a direct or indirect effect on services",
+        "An unplanned interruption to a service or reduction in the quality of a service",
+        "A cause, or potential cause, of one or more incidents",
+        "A problem that has been analyzed but has not been resolved"
+      ],
+      "answer": "An unplanned interruption to a service or reduction in the quality of a service",
+      "explanation": "An incident is an unplanned interruption to a service or reduction in the quality of a service.",
+      "unit": "Key terms"
+    },
+    {
+      "question": "Identify the missing word(s) in the following sentence. A known error is a(n) [?] that has been analyzed but has not been resolved.",
+      "choices": [
+        "Change",
+        "Incident",
+        "Event",
+        "Problem"
+      ],
+      "answer": "Problem",
+      "explanation": "A known error is a problem that has been analyzed but has not been resolved.",
+      "unit": "Key terms"
+    },
+    {
+      "question": "What is the purpose of the 'release management' practice?",
+      "choices": [
+        "Moving new or changed hardware, software, documentation, processes, or any other service component to live environments",
+        "Making new and changed services and features available for use",
+        "Ensuring that risks are properly assessed, authorizing changes to proceed and managing a change schedule in order to maximize the number of successful IT changes",
+        "Supporting the agreed quality of a service by handling all pre-defined, user-initiated service requests in an effective and user-friendly manner"
+      ],
+      "answer": "Making new and changed services and features available for use",
+      "explanation": "Release management is the practice of making new and changed services and features available for use.",
+      "unit": "Practices"
+    },
+    {
+      "question": "What is defined as the practice of establishing and nurturing links between an organization and its stakeholders at strategic and tactical levels?",
+      "choices": [
+        "Relationship management",
+        "Service request management",
+        "Service level management",
+        "Service desk"
+      ],
+      "answer": "Relationship management",
+      "explanation": "Relationship management is the practice of establishing and nurturing links between an organization and its stakeholders at strategic and tactical levels.",
+      "unit": "Practices"
+    },
+    {
+      "question": "What is defined as the practice of systematically observing services and service components, and recording and reporting selected changes of state identified as events?",
+      "choices": [
+        "Problem management",
+        "Monitoring and event management",
+        "Service level management",
+        "Incident management"
+      ],
+      "answer": "Monitoring and event management",
+      "explanation": "Monitoring and event management systematically observes services and components, and records and reports selected changes of state identified as events.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Identify the missing word(s) in the following sentence. [?] is the practice of supporting the agreed quality of a service by handling all pre-defined, user-initiated service requests in an effective and user-friendly manner.",
+      "choices": [
+        "Problem management",
+        "Service desk",
+        "Service level management",
+        "Service request management"
+      ],
+      "answer": "Service request management",
+      "explanation": "Service request management is the practice of supporting the agreed quality of a service by handling all pre-defined, user-initiated service requests in an effective and user-friendly manner.",
+      "unit": "Practices"
+    },
+    {
+      "question": "As a Dion Training student, your desired outcome from taking the course is to pass your ITIL 4 Foundation exam. As the service provider, Dion Training also measures its success based on the number of students who pass the exam after taking our training. What best describes the activities performed by the service provider (Dion Training) and the service consumer (student) in order to co-create value and reach the desired outcome (the student passing their exam)?",
+      "choices": [
+        "Service offering",
+        "Service relationship management",
+        "Service provision",
+        "Service consumption"
+      ],
+      "answer": "Service relationship management",
+      "explanation": "Service relationship management refers to the joint activities performed by a service provider and a service consumer to ensure continual value co-creation based on agreed and available service offerings.",
+      "unit": "Concepts"
+    },
+    {
+      "question": "Fill in the blank. A service enables [?] co-creation by facilitating outcomes that customers want to achieve.",
+      "choices": [
+        "Utility",
+        "Value",
+        "Output",
+        "Warranty"
+      ],
+      "answer": "Value",
+      "explanation": "Value is the perceived benefits, usefulness, and importance of something. A service enables value co-creation by facilitating outcomes that customers want to achieve.",
+      "unit": "Concepts"
+    },
+    {
+      "question": "Which describes the assurance that a product or service will meet agreed requirements?",
+      "choices": [
+        "Utility",
+        "Warranty",
+        "Value",
+        "Output"
+      ],
+      "answer": "Warranty",
+      "explanation": "Warranty is the assurance that a product or service will meet agreed requirements. When a service has warranty, it is 'fit for use'.",
+      "unit": "Key terms"
+    },
+    {
+      "question": "How often should the guiding principles be changed within your organization?",
+      "choices": [
+        "Monthly",
+        "Quarterly",
+        "Yearly",
+        "Never"
+      ],
+      "answer": "Never",
+      "explanation": "Guiding principles are universally applicable and enduring. They are never changed within the organization; they give seven areas to focus on during continual improvement.",
+      "unit": "Principles"
+    },
+    {
+      "question": "What is the main benefit of following the guiding principle of 'progress iteratively with feedback'?",
+      "choices": [
+        "Faster responses to customers and business needs",
+        "Overall lower quality in the project",
+        "Reduced flexibility",
+        "Longer periods of time before a product is delivered"
+      ],
+      "answer": "Faster responses to customers and business needs",
+      "explanation": "Progress iteratively with feedback allows faster responses to customer and business needs.",
+      "unit": "Principles"
+    },
+    {
+      "question": "Your team is working on developing a new service and has chosen to use an Agile method of working. As part of this, your team has created an 'information radiator' in the common areas of your floor of the office. This 'information radiator' contains the list of things that must be done in the project, the current status of the project, a listing of risks associated with the project, and the overall objective/goal of the project. Based on the information provided in this scenario, which guiding principle is being demonstrated through the use of this 'information radiator'?",
+      "choices": [
+        "Focus on value",
+        "Keep it simple and practical",
+        "Optimize and automate",
+        "Collaborate and promote visibility"
+      ],
+      "answer": "Collaborate and promote visibility",
+      "explanation": "'Collaborate and promote visibility' relies on personnel working across boundaries. An information radiator increases visibility and collaboration.",
+      "unit": "Principles"
+    },
+    {
+      "question": "Which guiding principle requires coordination across the organization in order to best understand how a complicated service works?",
+      "choices": [
+        "Think and work holistically",
+        "Keep it simple and practical",
+        "Optimize and automate",
+        "Focus on value"
+      ],
+      "answer": "Think and work holistically",
+      "explanation": "'Think and work holistically' says services are delivered through the coordination and integration of the four dimensions of service management, seen end to end.",
+      "unit": "Principles"
+    },
+    {
+      "question": "You have been asked to create a standard process for approving new accounts on your corporate network. You have been working on this process for about 2 weeks because you are trying to create rules to handle every possible exception to the process. Frustrated, you ask your coworker, Nancy, how she would approach the problem. She states, \"Well, I would create a process for the most common three types of account creation which account for 99% of all requests made. Then, create a blanket rule at the end of the process that says, 'If the account doesn't belong to one of the above three categories, elevate the request to your supervisor'. This will allow the supervisors to handle the exception, which only accounts for 1% of all account requests, and you can create that process in just a few hours.\" What guiding principle is Nancy recommending you to follow with her approach to solving this problem?",
+      "choices": [
+        "Progress iteratively with feedback",
+        "Optimize and automate",
+        "Keep it simple and practical",
+        "Focus on value"
+      ],
+      "answer": "Keep it simple and practical",
+      "explanation": "Keep it simple and practical: cover the common cases and elevate the rare exceptions instead of building rules for every possibility.",
+      "unit": "Principles"
+    },
+    {
+      "question": "Dion Training Solutions has two departments within the company: Training and Operations. Which dimension of service management is focused on how a company structures its human resources?",
+      "choices": [
+        "Partners and suppliers",
+        "Value streams and processes",
+        "Organizations and people",
+        "Information and technology"
+      ],
+      "answer": "Organizations and people",
+      "explanation": "The 'organization and people' dimension covers roles and responsibilities, formal organizational structures, culture, and required staffing and competencies.",
+      "unit": "Dimensions"
+    },
+    {
+      "question": "What does a centralized service desk require?",
+      "choices": [
+        "Walk-in service hours",
+        "Robotic process automation",
+        "Good workflow systems for routing and escalation",
+        "Outsourced employees"
+      ],
+      "answer": "Good workflow systems for routing and escalation",
+      "explanation": "A centralized service desk requires supporting technologies such as workflow systems for routing and escalation, workforce management, a centralized knowledge base, intelligent telephony, automatic call distribution, and remote access tools.",
+      "unit": "Practices"
+    },
+    {
+      "question": "What is a documented agreement between a service provider and a customer that identifies both the services required and the expected level of service?",
+      "choices": [
+        "Memorandum of Understanding",
+        "Business Partnership Agreement",
+        "Service Level Agreement",
+        "Interconnection Service Agreement"
+      ],
+      "answer": "Service Level Agreement",
+      "explanation": "A service level agreement (SLA) is a documented agreement between a service provider and a customer that identifies both the services required and the expected level of service.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Your company has five branch offices located across the country. To support each of these branch offices, a small service desk has been created for each office and it is co-located with the users to whom they are providing service and support. What model of service desk is your company using?",
+      "choices": [
+        "Virtual",
+        "Centralized",
+        "Follow-the-sun",
+        "Local"
+      ],
+      "answer": "Local",
+      "explanation": "A local service desk involves analysts working in a co-located space or building. Multiple locations can each have a local service desk.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Dion Training has decided to offer two membership levels to their training programs. The first membership level includes all of their video courses, practice exams, and study guides for a single monthly fee. This plan does not provide the students with the actual exam voucher to take the certification exams, though. What term best describes this membership level which provides several services for a single price?",
+      "choices": [
+        "An outcome",
+        "Value",
+        "A service offering",
+        "An output"
+      ],
+      "answer": "A service offering",
+      "explanation": "A service offering is a description of one or more services, designed to address the needs of a target consumer group (which may include goods, access to resources, and service actions). In the case of this service offering, Dion Training is providing students with everything they need to study for the certification exam (videos, practice exams, and a study guide), but they are not providing the students with the actual exam voucher to take the exam. The service provider may offer a different package or bundle that provides the voucher as well.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Identify the missing word(s) in the following sentence. A customer is a person who defines the requirements for a service and takes responsibility for the [?] of service consumption.",
+      "choices": [
+        "Outcomes",
+        "Cost",
+        "Outputs",
+        "Benefits"
+      ],
+      "answer": "Outcomes",
+      "explanation": "A customer is a person who defines the requirements for a service and takes responsibility for the outcomes of service consumption.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Your company has recently engaged a new supplier to provide you with 3 routers that will handle 1 Gbps of throughput. They are scheduled for installation in three months. Your team is currently configuring the devices in preparation for installation into the network architecture based upon the design requirements. Which value chain activity would best categorize your configuration actions in this scenario?",
+      "choices": [
+        "Design and transition",
+        "Engage",
+        "Obtain/build",
+        "Deliver and support"
+      ],
+      "answer": "Obtain/build",
+      "explanation": "The 'obtain/build' value chain activity ensures that service components are available when and where they are needed and meet agreed specifications. Configuration of the devices based upon the designs provided would best be classified as an action that occurs during the 'obtain/build' value chain activity.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Management has set a goal to reduce the number of physical servers in the datacenter by 10% this year. Your team is responsible for creating a plan to migrate 50% of the physical servers into virtualized systems. Which step of the continual improvement model are you currently working on?",
+      "choices": [
+        "Where do we want to be",
+        "How do we get there",
+        "Where are we now",
+        "Take action"
+      ],
+      "answer": "How do we get there",
+      "explanation": "The 'how do we get there' step of the continual improvement model is focused on outlining the plan of action to be undertaken to accomplish the goals set forth in the 'where do we want to be' step of the model.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Your company has decided to install a service management tool that provides incident management as one of its functions. What is the benefit of using an incident management system?",
+      "choices": [
+        "It can provide automated resolution and closure of complex incidents",
+        "It can ensure that incidents are resolved within the agreed upon timeframe in the service level agreement (SLA)",
+        "It can provide automated matching of incidents to problems or known errors",
+        "The system can provide specialized knowledge for solving complicated incidents"
+      ],
+      "answer": "It can provide automated matching of incidents to problems or known errors",
+      "explanation": "Modern IT service management tools can provide automated matching of incidents to other incidents, problems, or known errors. While the tools may help with resolving incidents faster, they cannot automatically ensure that incidents are resolved within the agreed timeframes from the SLA.",
+      "unit": "Practices"
+    },
+    {
+      "question": "You are in a quarterly service level management review with your supervisor. The manager asks your supervisor if the service desk has been meeting their SLA target metrics. Your supervisor proudly proclaims that everything is 'green' (meaning, we are meeting all of the targets). Just then, another executive asks, \"If everything is showing as 'green', why am I hearing other users complain that the service is always unavailable for use?\" What might be the reason for this?",
+      "choices": [
+        "Your supervisor's data is based on operational metrics",
+        "Your supervisor's data is based on business metrics",
+        "Your supervisor's data is based on availability metrics",
+        "Your supervisor's data is not based on business outcomes"
+      ],
+      "answer": "Your supervisor's data is not based on business outcomes",
+      "explanation": "Often, service level management reviews show as a 'watermelon', all green on the outside and red on the inside. This means that teams are often measuring the wrong things. For example, if you are measuring the uptime of a single server, this isn't important to the end user or business objective or outcome. Instead, there should be a balanced 'bundle' of metrics to properly account for the business objectives as defined by outcomes and not simply operational metrics.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Your company has spent the last 12 months working on a new improvement to the customer relationship management software in an effort to increase customer satisfaction by 4%. Janet analyzes the current metrics and compares them against the baseline metrics from 12 months ago. Which step of the continual improvement model is Janet working in?",
+      "choices": [
+        "Did we get there",
+        "Where are we now",
+        "How do we get there",
+        "Take action"
+      ],
+      "answer": "Did we get there",
+      "explanation": "The 'did we get there' step is focused on checking the new state of the improvement initiative and comparing it to the original baseline to determine if the desired goal has been reached.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Your organization was having a big problem with cybersecurity due to poor password management practices. You had led an improvement initiative to increase the security of the authentication system by implementing two-factor authentication. The original goal was to get at least 35% of the users to utilize two-factor authentication. During the first phase of your improvement initiative, using the two-factor authentication was voluntary for users. By the end of the first phase, it was determined that 43% of users chose to use the two-factor authentication. You want to continue the improvement efforts and increase usage to 100%. Which step in the continual improvement model should you begin with?",
+      "choices": [
+        "Where are we now",
+        "What is the vision",
+        "How do we keep the momentum going",
+        "How do we get there"
+      ],
+      "answer": "How do we keep the momentum going",
+      "explanation": "The 'how do we keep the momentum going' step of the continual improvement model is used once the improvement has delivered the expected value and the focus is now shifting to increased improvement or to maintain the gains made by the improvement initiative",
+      "unit": "Practices"
+    },
+    {
+      "question": "Your laptop was connected to the corporate wireless network this morning but when you came back from lunch, it refuses to connect to the network. What term best describes this scenario?",
+      "choices": [
+        "Event",
+        "Problem",
+        "Incident",
+        "Request"
+      ],
+      "answer": "Incident",
+      "explanation": "An incident is an unplanned interruption to a service or reduction in the quality of a service. Since the wireless service is no longer working and this is an unplanned outage, it should be classified as an incident.",
+      "unit": "Practices"
+    },
+    {
+      "question": "If your company is using a single service desk located in one office building to support users from around the world, what type of service desk might this be?",
+      "choices": [
+        "Virtual",
+        "Centralized",
+        "Follow-the-sun",
+        "Local"
+      ],
+      "answer": "Centralized",
+      "explanation": "A centralized service desk includes a team of employees working in a single location.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Your laptop only has a 256GB of SSD storage installed. You have been traveling for work for the last 2 weeks and have downloaded a lot of video files to your internal storage device. Your computer is having issues because there is not enough free space. You called your service desk, but since you are out of the country, they cannot remotely back up all the files on your laptop. They recommend that you move the large files from your internal storage device (256GB SSD) to an external hard drive to free up some available space. Unfortunately, you don't have an external hard drive with you, so you will purchase one at the store later today. How would you classify this situation and the solution recommended?",
+      "choices": [
+        "Incident",
+        "Workaround",
+        "Problem",
+        "Known error"
+      ],
+      "answer": "Known error",
+      "explanation": "A known error is a problem that has been analyzed but has not been resolved. Since the issue is known (hard drive is out of space), but not resolved (moving the large files to an external device to free up space), this is a known error.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Identify the missing word(s) in the following sentence. A sponsor is a person who authorizes [?} for service consumption.",
+      "choices": [
+        "Outcomes",
+        "Requirements",
+        "Outputs",
+        "Budget"
+      ],
+      "answer": "Budget",
+      "explanation": "A sponsor is a person who authorizes budget for service consumption. This can also be used to describe an organization or individual that provides financial or other support for an initiative.",
+      "unit": "Practices"
+    },
+    {
+      "question": "What is the purpose of the 'service configuration management' practice?",
+      "choices": [
+        "Supporting the agreed quality of a service by handling all pre-defined, user-initiated service requests in an effective and user-friendly manner",
+        "Setting clear business-based targets for service performance so that the delivery of a service can be properly assessed, monitored, and managed against these targets",
+        "Ensuring that accurate and reliable information about the configuration of services and the configuration items that support them are available when and where needed",
+        "Ensuring that risks are properly assessed, authorizing changes to proceed and managing a change schedule in order to maximize the number of successful IT changes"
+      ],
+      "answer": "Ensuring that accurate and reliable information about the configuration of services and the configuration items that support them are available when and where needed",
+      "explanation": "Service configuration management is the practice of ensuring that accurate and reliable information about the configuration of services, and the configuration items that support them, is available when and where needed.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Dion Training is an online training organization that provides asynchronous, on-demand video training for the ITIL 4 certifications. To provide these on-demand videos, Dion Training relies on a third-party service provider to host the videos securely and stream the content directly to students when requested through Dion Training's website. Dion Training is responsible for managing the amount of storage space utilized on the service provider's server, as well as determining whether a student may or may not watch a particular video. What best describes these activities?",
+      "choices": [
+        "Service consumption",
+        "Service provision",
+        "Service offering",
+        "Warranty of a service"
+      ],
+      "answer": "Service consumption",
+      "explanation": "Service consumption refers to the activities performed by an organization to consume services, which includes the management of the consumer’s resources needed to use the service, service use actions performed by users, and may include the receiving (acquiring) of goods.",
+      "unit": "Practices"
     }
   ]
 }
