@@ -249,6 +249,19 @@
       "explanation": "A standard change is low-risk, pre-authorized, and follows a documented, tested procedure that a defined trigger starts. The budget statement is also not a defining feature of a standard change, so check it against your course materials.",
       "unit": "ITIL",
       "answerSource": "claude"
+    },
+    {
+      "question": "Which practice can uncover issues that are managed through Continual improvement?",
+      "choices": [
+        "Service level management",
+        "Knowledge management",
+        "Problem management",
+        "Incident management"
+      ],
+      "answer": "Service level management",
+      "explanation": "Service level management monitors and reviews service performance against agreed targets. Gaps it uncovers become improvement opportunities. Problem management also finds issues to improve, so check the wording against your course materials.",
+      "unit": "ITIL",
+      "answerSource": "claude"
     }
   ]
 }
