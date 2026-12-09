@@ -168,6 +168,21 @@
       "explanation": "A problem is the underlying cause of one or more incidents. An incident is an unplanned interruption or quality reduction of a service.",
       "unit": "ITIL",
       "answerSource": "claude"
+    },
+    {
+      "question": "Which of the following is NOT one of the five service value system components?",
+      "choices": [
+        "Governance",
+        "Deliver and support",
+        "Service value chain",
+        "Practices",
+        "Guiding principles",
+        "Continual improvement"
+      ],
+      "answer": "Deliver and support",
+      "explanation": "The five service value system components are guiding principles, governance, service value chain, continual improvement and practices. Deliver and support is one of the six value chain activities, which sit inside the service value chain.",
+      "unit": "ITIL",
+      "answerSource": "claude"
     }
   ]
 }
