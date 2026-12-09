@@ -141,6 +141,191 @@
       "term": "deliver and support",
       "definition": "The purpose is to ensure that services are delivered and supported according to agreed specifications and stakeholders' expectations.",
       "unit": "ITIL"
+    },
+    {
+      "term": "utility",
+      "definition": "Fit for purpose: the functionality of a product or service that meets a need (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Concepts"
+    },
+    {
+      "term": "warranty",
+      "definition": "Fit for use: assurance that a product or service will meet agreed requirements for availability, capacity, continuity and security (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Concepts"
+    },
+    {
+      "term": "service management",
+      "definition": "A set of specialized organizational capabilities for enabling value for customers in the form of services (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Concepts"
+    },
+    {
+      "term": "cost",
+      "definition": "The amount of money spent on a specific activity or resource (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Concepts"
+    },
+    {
+      "term": "value",
+      "definition": "The perceived benefits, usefulness and importance of something (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Concepts"
+    },
+    {
+      "term": "risk",
+      "definition": "A possible event that could cause harm or loss, or make it more difficult to achieve objectives (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Concepts"
+    },
+    {
+      "term": "organization",
+      "definition": "A person or group of people that has its own functions, responsibilities, authorities and relationships (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Concepts"
+    },
+    {
+      "term": "partners and suppliers",
+      "definition": "The dimension covering relationships with other organizations involved in the design, development, deployment, delivery, support or continual improvement of services (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Dimensions"
+    },
+    {
+      "term": "focus on value",
+      "definition": "Everything the organization does should contribute to value for stakeholders (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Principles"
+    },
+    {
+      "term": "start where you are",
+      "definition": "Assess what already exists and build on it, rather than starting from scratch (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Principles"
+    },
+    {
+      "term": "progress iteratively with feedback",
+      "definition": "Work in small steps and use feedback to adjust (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Principles"
+    },
+    {
+      "term": "collaborate and promote visibility",
+      "definition": "Work together across boundaries and keep work transparent to stakeholders (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Principles"
+    },
+    {
+      "term": "think and work holistically",
+      "definition": "Consider the whole system, not just individual parts (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Principles"
+    },
+    {
+      "term": "keep it simple and practical",
+      "definition": "Use the fewest steps and resources needed to achieve the outcome (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Principles"
+    },
+    {
+      "term": "optimize and automate",
+      "definition": "Make the best use of resources and automate where it adds value (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Principles"
+    },
+    {
+      "term": "IT asset",
+      "definition": "Any financially valuable component that can contribute to the delivery of an IT product or service (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Key terms"
+    },
+    {
+      "term": "event",
+      "definition": "A change of state that has significance for the management of a configuration item or IT service (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Key terms"
+    },
+    {
+      "term": "configuration item",
+      "definition": "Any component that needs to be managed in order to deliver an IT service (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Key terms"
+    },
+    {
+      "term": "change",
+      "definition": "The addition, modification or removal of anything that could have a direct or indirect effect on services (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Key terms"
+    },
+    {
+      "term": "incident",
+      "definition": "An unplanned interruption to a service, or a reduction in the quality of a service (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Key terms"
+    },
+    {
+      "term": "problem",
+      "definition": "A cause, or potential cause, of one or more incidents (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Key terms"
+    },
+    {
+      "term": "known error",
+      "definition": "A problem that has been analyzed but has not been resolved (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Key terms"
+    },
+    {
+      "term": "information security management",
+      "definition": "Protecting information and the availability, integrity and confidentiality of the organization's information (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Practices"
+    },
+    {
+      "term": "relationship management",
+      "definition": "Building and maintaining good relationships between the organization and its stakeholders (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Practices"
+    },
+    {
+      "term": "supplier management",
+      "definition": "Making sure suppliers and their performance are managed effectively (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Practices"
+    },
+    {
+      "term": "IT asset management",
+      "definition": "Planning and managing the full lifecycle of IT assets (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Practices"
+    },
+    {
+      "term": "monitoring and event management",
+      "definition": "Systematically observing services and events to detect issues and decide how to respond (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Practices"
+    },
+    {
+      "term": "release management",
+      "definition": "Making new or changed services and features available for use (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Practices"
+    },
+    {
+      "term": "service configuration management",
+      "definition": "Keeping accurate and reliable information about configuration items and their relationships (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Practices"
+    },
+    {
+      "term": "deployment management",
+      "definition": "Moving new hardware, software, documentation and processes into live environments (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Practices"
+    },
+    {
+      "term": "change enablement",
+      "definition": "Ensuring changes are assessed, authorized and scheduled so that risk is controlled and successful changes are maximized (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Practices"
+    },
+    {
+      "term": "incident management",
+      "definition": "Restoring normal service as quickly as possible after an incident (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Practices"
+    },
+    {
+      "term": "problem management",
+      "definition": "Finding and addressing root causes of incidents to reduce their likelihood and impact (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Practices"
+    },
+    {
+      "term": "service request management",
+      "definition": "Supporting users in making and receiving agreed standard service requests effectively (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Practices"
+    },
+    {
+      "term": "service desk",
+      "definition": "The single point of contact between the service provider and its users (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Practices"
+    },
+    {
+      "term": "service level management",
+      "definition": "Setting clear targets for service levels and assessing performance against them (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Practices"
+    },
+    {
+      "term": "continual improvement",
+      "definition": "Aligning the organization's practices and services with changing business needs through ongoing improvement (standard ITIL 4 definition, not from your course notes)",
+      "unit": "Practices"
     }
   ],
   "questions": [
