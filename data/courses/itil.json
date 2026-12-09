@@ -302,6 +302,19 @@
       "explanation": "Guiding principles are recommendations that guide an organization in all circumstances, regardless of changes to its goals, strategies, type of work, or management structure. Governance also directs an organization, but the question's focus on lasting direction through change points to the guiding principles.",
       "unit": "ITIL",
       "answerSource": "claude"
+    },
+    {
+      "question": "Your organization is concerned with the lack of trend analysis of incident records. With which management practice would this cause an issue?",
+      "choices": [
+        "Service level management",
+        "Monitoring and event management",
+        "Incident management",
+        "Problem management"
+      ],
+      "answer": "Problem management",
+      "explanation": "Problem management analyzes incident records to find trends and underlying causes, so recurring incidents can be fixed at the root. Monitoring and event management detects events as they happen but does not analyze trends across incident records.",
+      "unit": "ITIL",
+      "answerSource": "claude"
     }
   ]
 }
