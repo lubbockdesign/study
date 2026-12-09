@@ -315,6 +315,19 @@
       "explanation": "Problem management analyzes incident records to find trends and underlying causes, so recurring incidents can be fixed at the root. Monitoring and event management detects events as they happen but does not analyze trends across incident records.",
       "unit": "ITIL",
       "answerSource": "claude"
+    },
+    {
+      "question": "Identify the missing words from the following sentence. Regarding the Continual improvement model, \"organizational change management and ______ practices should be used to embed the changes in the organization and ensure that the improvements and the changed behaviours are not at risk of reversion.\"",
+      "choices": [
+        "Service level management",
+        "Problem management",
+        "Service request management",
+        "Knowledge management"
+      ],
+      "answer": "Knowledge management",
+      "explanation": "Organizational change management and knowledge management practices are used together to embed changes in the organization, so improvements and changed behaviors are not at risk of reverting.",
+      "unit": "ITIL",
+      "answerSource": "claude"
     }
   ]
 }
