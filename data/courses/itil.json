@@ -183,6 +183,19 @@
       "explanation": "The five service value system components are guiding principles, governance, service value chain, continual improvement and practices. Deliver and support is one of the six value chain activities, which sit inside the service value chain.",
       "unit": "ITIL",
       "answerSource": "claude"
+    },
+    {
+      "question": "Which concept of service management is based on such aspects as availability, capacity, and continuity?",
+      "choices": [
+        "Utility",
+        "Warranty",
+        "Capability",
+        "Resource"
+      ],
+      "answer": "Warranty",
+      "explanation": "Warranty is the assurance that a product or service will meet agreed requirements. It is based on aspects such as availability, capacity, continuity and security. Utility is fit for purpose; warranty is fit for use.",
+      "unit": "ITIL",
+      "answerSource": "claude"
     }
   ]
 }
