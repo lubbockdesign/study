@@ -1486,6 +1486,402 @@
       "answer": "Initiating standard changes to fulfill service requests",
       "explanation": "Standard changes to services can be initiated and fulfilled as service requests in design and transition.",
       "unit": "Value chain"
+    },
+    {
+      "question": "Which of the following is NOT a problem identification activity?",
+      "choices": [
+        "Detecting duplicate and recurring issues",
+        "Logging an incident",
+        "Performing trend analysis of incident records",
+        "Analysis of multiple incidents that may be linked together"
+      ],
+      "answer": "Logging an incident",
+      "explanation": "Logging an incident is an incident management activity. Problem management focuses on trend analysis, detecting duplicate or recurring issues, and analyzing linked incidents.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Which value chain activity ensures continual improvement of products, services, and practices across all value chain activities and the four dimensions of service management?",
+      "choices": [
+        "Improve",
+        "Plan",
+        "Deliver and support",
+        "Obtain/build"
+      ],
+      "answer": "Improve",
+      "explanation": "The improve activity ensures continual improvement across all value chain activities and the four dimensions.",
+      "unit": "Value chain"
+    },
+    {
+      "question": "Betsy has been hired to lead process improvement. You have shared the overall vision, and she is analyzing current resources, processes, and metrics. What step of the continual improvement model is Betsy performing?",
+      "choices": [
+        "What is the vision",
+        "Where do we want to be",
+        "How do we get there",
+        "Where are we now"
+      ],
+      "answer": "Where are we now",
+      "explanation": "The 'where are we now' step determines the current state, including existing processes, objective metrics, and resources.",
+      "unit": "Continual improvement"
+    },
+    {
+      "question": "During which step of the continual improvement model are change management and release management usually performed?",
+      "choices": [
+        "Where do we want to be",
+        "Take action",
+        "Where are we now",
+        "What is the vision"
+      ],
+      "answer": "Take action",
+      "explanation": "The 'take action' step performs the work to reach the goals. Change management implements changes and release management makes new features available.",
+      "unit": "Continual improvement"
+    },
+    {
+      "question": "Janet compares 12-month customer satisfaction metrics against the baseline from 12 months ago to see if the goal was reached. What step of the continual improvement model is she in?",
+      "choices": [
+        "Did we get there",
+        "Where are we now",
+        "How do we get there",
+        "Take action"
+      ],
+      "answer": "Did we get there",
+      "explanation": "The 'did we get there' step checks the new state against the original baseline to see whether the goal was reached.",
+      "unit": "Continual improvement"
+    },
+    {
+      "question": "During which step of the continual improvement model do you create your objective baseline measurement?",
+      "choices": [
+        "What is the vision",
+        "Where are we now",
+        "How do we get there",
+        "Where do we want to be"
+      ],
+      "answer": "Where are we now",
+      "explanation": "The 'where are we now' step includes objective measurement through metrics, which creates the baseline.",
+      "unit": "Continual improvement"
+    },
+    {
+      "question": "Two-factor authentication usage reached 43% against a 35% goal, and you now want 100% usage. Which step of the continual improvement model should you begin with?",
+      "choices": [
+        "Where are we now",
+        "What is the vision",
+        "How do we keep the momentum going",
+        "How do we get there"
+      ],
+      "answer": "How do we keep the momentum going",
+      "explanation": "This step is used once an improvement has delivered expected value, to build on the gains and continue improving.",
+      "unit": "Continual improvement"
+    },
+    {
+      "question": "Your laptop connected to the corporate wireless network this morning but now refuses to connect. What term best describes this scenario?",
+      "choices": [
+        "Event",
+        "Problem",
+        "Incident",
+        "Request"
+      ],
+      "answer": "Incident",
+      "explanation": "An incident is an unplanned interruption to a service or a reduction in its quality. A wireless outage is an unplanned interruption.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Which ITIL concept describes continual improvement?",
+      "choices": [
+        "Four dimensions of service management",
+        "Service value chain",
+        "Practices",
+        "Service value system"
+      ],
+      "answer": "Service value system",
+      "explanation": "The service value system includes guiding principles, governance, the service value chain, practices, and continual improvement.",
+      "unit": "Value chain"
+    },
+    {
+      "question": "How does 'service request management' contribute to the 'engage' value chain activity?",
+      "choices": [
+        "It ensures that users continue to be productive when they need assistance from the service provider",
+        "It collects user-specific requirements, sets expectations, and provides status updates",
+        "By initiating standard changes to fulfill service requests",
+        "It acquires pre-approved service components to help fulfill service requests"
+      ],
+      "answer": "It collects user-specific requirements, sets expectations, and provides status updates",
+      "explanation": "The engage activity includes regular communication to collect user requirements, set expectations, and provide status updates.",
+      "unit": "Practices"
+    },
+    {
+      "question": "What is an example of an action a service request management employee would undertake as part of the 'improve' activity?",
+      "choices": [
+        "Communicate with consumers to understand their requirements",
+        "Initiate and fulfill standard changes",
+        "Provide trend, quality, and feedback information about requests",
+        "Fulfill the consumer's service requests through acquisition of service components"
+      ],
+      "answer": "Provide trend, quality, and feedback information about requests",
+      "explanation": "The improve activity includes providing trend, quality and feedback information about request fulfillment.",
+      "unit": "Value chain"
+    },
+    {
+      "question": "What does a centralized service desk require?",
+      "choices": [
+        "Knowledge base",
+        "Walk-in service hours",
+        "24x7 support",
+        "Outsourced employees"
+      ],
+      "answer": "Knowledge base",
+      "explanation": "A centralized service desk requires supporting technologies such as a centralized knowledge base. 24x7 support and outsourcing are not required.",
+      "unit": "Practices"
+    },
+    {
+      "question": "A single service desk in one office building supports users around the world. What type of service desk is this?",
+      "choices": [
+        "Virtual",
+        "Centralized",
+        "Follow-the-sun",
+        "Local"
+      ],
+      "answer": "Centralized",
+      "explanation": "A centralized service desk is a team working in a single location.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Which of the following is NOT a valid source of service level management data for analyzing SLAs?",
+      "choices": [
+        "Customer feedback",
+        "Competitor's metrics",
+        "Operational metrics",
+        "Business metrics"
+      ],
+      "answer": "Competitor's metrics",
+      "explanation": "SLA analysis should use customer feedback, customer engagement, business measures, business metrics, and operational metrics, not competitor metrics.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Your laptop's 256GB SSD is full after two weeks of travel. Service desk recommends moving large files to an external drive for now. How would you classify this situation and the recommended solution?",
+      "choices": [
+        "Incident",
+        "Workaround",
+        "Problem",
+        "Known error"
+      ],
+      "answer": "Known error",
+      "explanation": "A known error is a problem that has been analyzed but not resolved. The cause (full drive) is known, and a workaround is in place.",
+      "unit": "Practices"
+    },
+    {
+      "question": "How does 'service level management' contribute to the 'engage' value chain activity?",
+      "choices": [
+        "Collects feedback during interactions and communicates service performance objectives to the operations and support teams",
+        "Provides feedback from interactions with customers into new or changed services",
+        "Collects and processes feedback from customers and users",
+        "Provides information about the actual service performance and trends"
+      ],
+      "answer": "Collects and processes feedback from customers and users",
+      "explanation": "The engage activity in service level management collects and processes feedback from customers and users.",
+      "unit": "Practices"
+    },
+    {
+      "question": "A sponsor is a person who authorizes ______ for service consumption.",
+      "choices": [
+        "Outcomes",
+        "Requirements",
+        "Outputs",
+        "Budget"
+      ],
+      "answer": "Budget",
+      "explanation": "A sponsor is a person who authorizes budget for service consumption.",
+      "unit": "Concepts"
+    },
+    {
+      "question": "What is the definition of a problem?",
+      "choices": [
+        "The addition, modification, or removal of anything that could have a direct or indirect effect on services",
+        "An unplanned interruption to a service or reduction in the quality of a service",
+        "A cause, or potential cause, of one or more incidents",
+        "An issue that has been analyzed but has not been resolved"
+      ],
+      "answer": "A cause, or potential cause, of one or more incidents",
+      "explanation": "A problem is a cause, or potential cause, of one or more incidents.",
+      "unit": "Key terms"
+    },
+    {
+      "question": "What is defined as the addition, modification, or removal of anything that could have a direct or indirect effect on services?",
+      "choices": [
+        "Change",
+        "Event",
+        "Incident",
+        "Problem"
+      ],
+      "answer": "Change",
+      "explanation": "A change is the addition, modification, or removal of anything that could have a direct or indirect effect on services.",
+      "unit": "Key terms"
+    },
+    {
+      "question": "What is defined as the practice of ensuring that accurate and reliable information about the configuration of services and the configuration items that support them are available when and where needed?",
+      "choices": [
+        "Ensuring that accurate and reliable information about the configuration of services and the configuration items that support them are available when and where needed",
+        "Supporting the agreed quality of a service by handling all pre-defined, user-initiated service requests",
+        "Setting clear business-based targets for service performance",
+        "Ensuring that risks are properly assessed and changes are authorized"
+      ],
+      "answer": "Ensuring that accurate and reliable information about the configuration of services and the configuration items that support them are available when and where needed",
+      "explanation": "Service configuration management keeps accurate and reliable configuration information available when and where needed.",
+      "unit": "Practices"
+    },
+    {
+      "question": "What is the purpose of the 'service request management' practice?",
+      "choices": [
+        "Establishing and nurturing links between an organization and its stakeholders at strategic and tactical levels",
+        "Setting clear business-based targets for service performance",
+        "Ensuring that an organization's suppliers and their performance levels are managed appropriately",
+        "Supporting the agreed quality of a service by handling all pre-defined, user-initiated service requests in an effective and user-friendly manner"
+      ],
+      "answer": "Supporting the agreed quality of a service by handling all pre-defined, user-initiated service requests in an effective and user-friendly manner",
+      "explanation": "Service request management supports the agreed quality of a service by handling pre-defined, user-initiated requests effectively.",
+      "unit": "Practices"
+    },
+    {
+      "question": "What is defined as the practice of protecting an organization by understanding and managing risks to the confidentiality, integrity, and availability of information?",
+      "choices": [
+        "Information security management",
+        "Availability management",
+        "Service continuity management",
+        "Change enablement"
+      ],
+      "answer": "Information security management",
+      "explanation": "Information security management protects the organization by managing risks to the confidentiality, integrity, and availability of information.",
+      "unit": "Practices"
+    },
+    {
+      "question": "Dion Training relies on a third-party provider to host and stream its videos, and manages the storage it uses and which students may watch which videos. What best describes these activities?",
+      "choices": [
+        "Service consumption",
+        "Service provision",
+        "Service offering",
+        "Warranty of a service"
+      ],
+      "answer": "Service consumption",
+      "explanation": "Service consumption covers the activities an organization performs to consume services, including managing the resources needed to use the service.",
+      "unit": "Concepts"
+    },
+    {
+      "question": "What is the definition of a customer?",
+      "choices": [
+        "A person who authorizes budget for service consumption",
+        "A person who works for an organization other than the service provider",
+        "A person who uses services",
+        "A person who defines the requirements for a service and takes responsibility for the outcomes of service consumption"
+      ],
+      "answer": "A person who defines the requirements for a service and takes responsibility for the outcomes of service consumption",
+      "explanation": "A customer defines the requirements for a service and takes responsibility for the outcomes of service consumption.",
+      "unit": "Concepts"
+    },
+    {
+      "question": "What term best describes a service that is 'fit for use'?",
+      "choices": [
+        "Utility",
+        "Value",
+        "Warranty",
+        "Outcome"
+      ],
+      "answer": "Warranty",
+      "explanation": "Warranty is the assurance that a product or service will meet agreed requirements. A service with warranty is 'fit for use'.",
+      "unit": "Concepts"
+    },
+    {
+      "question": "What are guiding principles considered?",
+      "choices": [
+        "Mandatory actions",
+        "Prescriptive requirements",
+        "Recommendations",
+        "Governance"
+      ],
+      "answer": "Recommendations",
+      "explanation": "Guiding principles are recommendations. They are not prescriptive or mandatory.",
+      "unit": "Principles"
+    },
+    {
+      "question": "You investigate an email service that is not meeting its intended outcomes. You determine the intended outcome, then observe the current service objectively. What guiding principle does this follow?",
+      "choices": [
+        "Optimize and automate",
+        "Keep it simple and practical",
+        "Collaborate and promote visibility",
+        "Start where you are"
+      ],
+      "answer": "Start where you are",
+      "explanation": "Start where you are means investigating and understanding the current state before changing anything, and reusing what works.",
+      "unit": "Principles"
+    },
+    {
+      "question": "A start-up releases an app with 4 of 15 functions, changes one based on feedback, and adds a function every 3 weeks. What guiding principle does this follow?",
+      "choices": [
+        "Optimize and automate",
+        "Start where you are",
+        "Progress iteratively with feedback",
+        "Keep it simple and practical"
+      ],
+      "answer": "Progress iteratively with feedback",
+      "explanation": "The company released a limited version, then improved it in small steps based on user feedback.",
+      "unit": "Principles"
+    },
+    {
+      "question": "Which guiding principle is focused on increasing communication both within the project and outside of it?",
+      "choices": [
+        "Keep it simple and practical",
+        "Collaborate and promote visibility",
+        "Progress iteratively with feedback",
+        "Optimize and automate"
+      ],
+      "answer": "Collaborate and promote visibility",
+      "explanation": "Collaborate and promote visibility relies on working across boundaries and establishing communication channels with stakeholders.",
+      "unit": "Principles"
+    },
+    {
+      "question": "Which guiding principle is concerned with understanding how all the parts of an organization work together in an integrated way?",
+      "choices": [
+        "Focus on value",
+        "Keep it simple and practical",
+        "Think and work holistically",
+        "Optimize and automate"
+      ],
+      "answer": "Think and work holistically",
+      "explanation": "Think and work holistically means delivering services through the coordination and integration of the four dimensions.",
+      "unit": "Principles"
+    },
+    {
+      "question": "A Service Desk manager eliminates metrics that provide no value from a list of 150 reports. Which guiding principle is being followed?",
+      "choices": [
+        "Optimize and automate",
+        "Progress iteratively with feedback",
+        "Keep it simple and practical",
+        "Collaborate and promote visibility"
+      ],
+      "answer": "Keep it simple and practical",
+      "explanation": "If a metric does not contribute to value creation, eliminate it. This is 'keep it simple and practical', not automation, since no automation is mentioned.",
+      "unit": "Principles"
+    },
+    {
+      "question": "Which service management dimension is focused on an organization's relationships with other organizations in order to deliver its services?",
+      "choices": [
+        "Organizations and people",
+        "Information and technology",
+        "Partners and suppliers",
+        "Value streams and processes"
+      ],
+      "answer": "Partners and suppliers",
+      "explanation": "The partners and suppliers dimension covers relationships with other organizations involved in designing, delivering, supporting, and improving services.",
+      "unit": "Dimensions"
+    },
+    {
+      "question": "Which of these are a key focus of the 'value streams and processes' dimension?",
+      "choices": [
+        "Workflow management and inventory systems",
+        "Activities that transform inputs into outputs",
+        "Roles and responsibilities",
+        "Contracts and agreements"
+      ],
+      "answer": "Activities that transform inputs into outputs",
+      "explanation": "The value streams and processes dimension focuses on activities, including processes that transform inputs into outputs.",
+      "unit": "Dimensions"
     }
   ]
 }
