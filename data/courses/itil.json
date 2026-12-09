@@ -155,6 +155,19 @@
       "answer": "Direct observation should never be the preferred option.",
       "explanation": "Direct observation gives the most accurate picture of processes and services as they really are. The other three statements are true: reporting can change behavior (the observer effect), measurement should support what you observe rather than replace it, and reports can hide underlying issues.",
       "unit": "ITIL"
+    },
+    {
+      "question": "What is the definition of a problem, in ITIL terms?",
+      "choices": [
+        "The addition, modification, or removal of a service or service component and its associated documentation.",
+        "The cause, or potential cause, of one or more incidents.",
+        "An event that will cause an interruption or quality reduction of a service.",
+        "A warning that a threshold has been reached, something has changed, or a failure has occurred."
+      ],
+      "answer": "The cause, or potential cause, of one or more incidents.",
+      "explanation": "A problem is the underlying cause of one or more incidents. An incident is an unplanned interruption or quality reduction of a service.",
+      "unit": "ITIL",
+      "answerSource": "claude"
     }
   ]
 }
