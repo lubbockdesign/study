@@ -235,6 +235,20 @@
       "explanation": "Deploying a planned fix across several computers, following a procedure and recording it in the CMS is a change. The breach itself was the incident; the fix is the change made in response.",
       "unit": "ITIL",
       "answerSource": "claude"
+    },
+    {
+      "question": "Which of the following statements is NOT true about a standard change?",
+      "choices": [
+        "The change's budget is predetermined or controlled by the requestor.",
+        "The change tasks are tested and documented.",
+        "The risk of the change is high.",
+        "A defined trigger occurs that causes the change.",
+        "The change is pre-authorized."
+      ],
+      "answer": "The risk of the change is high.",
+      "explanation": "A standard change is low-risk, pre-authorized, and follows a documented, tested procedure that a defined trigger starts. The budget statement is also not a defining feature of a standard change, so check it against your course materials.",
+      "unit": "ITIL",
+      "answerSource": "claude"
     }
   ]
 }
