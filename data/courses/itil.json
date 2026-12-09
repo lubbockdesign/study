@@ -222,6 +222,19 @@
       "explanation": "Problem and incident management can complement each other, since problem management finds root causes that help resolve incidents. They can also conflict, for example when a quick workaround for an incident delays a permanent fix.",
       "unit": "ITIL",
       "answerSource": "claude"
+    },
+    {
+      "question": "A recent security breach on a single computer at your organization has resulted in the need to deploy a security fix on several computers. You develop a procedure for deploying the fix on the computers and record everything in the Configuration management system (CMS). Of which of the following items is this example?",
+      "choices": [
+        "Incident",
+        "Problem",
+        "Change",
+        "Request"
+      ],
+      "answer": "Change",
+      "explanation": "Deploying a planned fix across several computers, following a procedure and recording it in the CMS is a change. The breach itself was the incident; the fix is the change made in response.",
+      "unit": "ITIL",
+      "answerSource": "claude"
     }
   ]
 }
