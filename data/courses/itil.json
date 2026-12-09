@@ -262,6 +262,19 @@
       "explanation": "Service level management monitors and reviews service performance against agreed targets. Gaps it uncovers become improvement opportunities. Problem management also finds issues to improve, so check the wording against your course materials.",
       "unit": "ITIL",
       "answerSource": "claude"
+    },
+    {
+      "question": "Which type of change is low risk, pre-authorized, and fully documented?",
+      "choices": [
+        "Standard change",
+        "Emergency change",
+        "All of these options",
+        "Normal change"
+      ],
+      "answer": "Standard change",
+      "explanation": "A standard change is low risk, pre-authorized, and fully documented. A normal change must be assessed and authorized before it goes ahead.",
+      "unit": "ITIL",
+      "answerSource": "claude"
     }
   ]
 }
